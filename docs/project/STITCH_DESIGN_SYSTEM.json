@@ -1,0 +1,1024 @@
+{
+  "projectId": "1014296600371485175",
+  "createProject": {
+    "id": 2,
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "{\"name\":\"projects/1014296600371485175\",\"title\":\"RepoForge - Code Repository Intelligence Platformu\",\"visibility\":\"PRIVATE\",\"projectType\":\"PROJECT_DESIGN\",\"origin\":\"STITCH\"}",
+          "type": "text"
+        }
+      ],
+      "structuredContent": {
+        "name": "projects/1014296600371485175",
+        "origin": "STITCH",
+        "projectType": "PROJECT_DESIGN",
+        "title": "RepoForge - Code Repository Intelligence Platformu",
+        "visibility": "PRIVATE"
+      }
+    }
+  },
+  "generateScreen": {
+    "id": 3,
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "{\"projectId\":\"1014296600371485175\",\"sessionId\":\"14140243353962273835\",\"outputComponents\":[{\"designSystem\":{\"name\":\"assets/a025bc3b96894b9d9b6fe44c1de165fb\",\"designSystem\":{\"displayName\":\"Forge Intelligence\",\"styleGuidelines\":\"## Brand & Style\\nThe design system is engineered for \\\"hacker-premium\\\" high-density environments. It targets a sophisticated audience of Turkish developers and DevOps engineers who require rapid information processing and mission-critical CI/CD oversight. \\n\\nThe aesthetic is a fusion of **Minimalism** and **Glassmorphism**, set against a deep, technical backdrop. It prioritizes clarity over decoration, using vibrant neon accents to signal state changes and code health. The interface should feel like a high-end command center—precise, dark-first, and highly responsive. All interactions utilize a 200ms transition curve to maintain a sense of fluid, mechanical speed.\\n\\n## Layout & Spacing\\nThis system employs a strict **12-column fluid grid** for desktop, collapsing to 4 columns on mobile. \\n- **Density:** The layout is high-density, utilizing a base-4 vertical rhythm. \\n- **Margins:** Main application containers use 24px (1.5rem) padding. \\n- **Grid:** Use a 16px gutter between columns. \\n- **Reflow:** On tablet viewports, sidebars should collapse into icons to preserve the horizontal space required for code diffs. Components should prioritize horizontal stacking for data-rich attributes.\\n\\n## Elevation & Depth\\nDepth is achieved through **Glassmorphism** rather than traditional drop shadows. \\n- **Backgrounds:** Use a subtle mesh gradient behind the main content area to create visual interest.\\n- **Surfaces:** Cards use the Deep Slate (#2A2A35) at 80% opacity with a 12px backdrop blur.\\n- **Borders:** Containers feature a 1px inner stroke (border-white/10) to define edges against the dark background.\\n- **Active Elevation:** When a card is hovered, increase its border-opacity and add a subtle glow using the Secondary Accent color (Electric Violet) at a very low spread.\\n\\n## Components\\n- **Buttons:** Primary buttons use the Neon Lime background with black text for maximum contrast. Secondary buttons are outlined with a 1px violet stroke.\\n- **Conflict Badges:** High-contrast, monochromatic backgrounds with bold IBM Plex Mono text (e.g., \\\"HIGH SEVERITY\\\" in Red/White).\\n- **PR Collision Chips:** Small, pill-shaped indicators that appear in list views to show branch drift.\\n- **Heatmap Cells:** Square nodes used for contribution graphs, using scales of Neon Lime (Success) and Electric Violet (CI Intensity).\\n- **Inputs:** Dark backgrounds with a subtle bottom border that glows Neon Lime on focus.\\n- **Lists:** High-density rows with 8px vertical padding, separated by 1px semi-transparent borders.\\n- **Radial Graphs:** Nodes for CI intelligence visualizations should use 2px Electric Violet strokes with a soft outer glow.\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#a3e635\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#131317\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#303034\",\"inverse_primary\":\"#446900\",\"inverse_surface\":\"#e4e1e7\",\"on_background\":\"#e4e1e7\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#213600\",\"on_primary_container\":\"#416400\",\"on_primary_fixed\":\"#121f00\",\"on_primary_fixed_variant\":\"#334f00\",\"on_secondary\":\"#3c0091\",\"on_secondary_container\":\"#c4abff\",\"on_secondary_fixed\":\"#23005c\",\"on_secondary_fixed_variant\":\"#5516be\",\"on_surface\":\"#e4e1e7\",\"on_surface_variant\":\"#c2cab0\",\"on_tertiary\":\"#68000a\",\"on_tertiary_container\":\"#b31420\",\"on_tertiary_fixed\":\"#410004\",\"on_tertiary_fixed_variant\":\"#930013\",\"outline\":\"#8c947c\",\"outline_variant\":\"#424936\",\"primary\":\"#ccff80\",\"primary_container\":\"#a3e635\",\"primary_fixed\":\"#b2f746\",\"primary_fixed_dim\":\"#98da27\",\"secondary\":\"#d0bcff\",\"secondary_container\":\"#571bc1\",\"secondary_fixed\":\"#e9ddff\",\"secondary_fixed_dim\":\"#d0bcff\",\"surface\":\"#131317\",\"surface_bright\":\"#39393d\",\"surface_container\":\"#1f1f23\",\"surface_container_high\":\"#2a292e\",\"surface_container_highest\":\"#353439\",\"surface_container_low\":\"#1b1b1f\",\"surface_container_lowest\":\"#0e0e12\",\"surface_dim\":\"#131317\",\"surface_tint\":\"#98da27\",\"surface_variant\":\"#353439\",\"tertiary\":\"#ffeae8\",\"tertiary_container\":\"#ffc4bf\",\"tertiary_fixed\":\"#ffdad7\",\"tertiary_fixed_dim\":\"#ffb3ad\"},\"designMd\":\"---\\nname: Forge Intelligence\\ncolors:\\n  surface: '#131317'\\n  surface-dim: '#131317'\\n  surface-bright: '#39393d'\\n  surface-container-lowest: '#0e0e12'\\n  surface-container-low: '#1b1b1f'\\n  surface-container: '#1f1f23'\\n  surface-container-high: '#2a292e'\\n  surface-container-highest: '#353439'\\n  on-surface: '#e4e1e7'\\n  on-surface-variant: '#c2cab0'\\n  inverse-surface: '#e4e1e7'\\n  inverse-on-surface: '#303034'\\n  outline: '#8c947c'\\n  outline-variant: '#424936'\\n  surface-tint: '#98da27'\\n  primary: '#ccff80'\\n  on-primary: '#213600'\\n  primary-container: '#a3e635'\\n  on-primary-container: '#416400'\\n  inverse-primary: '#446900'\\n  secondary: '#d0bcff'\\n  on-secondary: '#3c0091'\\n  secondary-container: '#571bc1'\\n  on-secondary-container: '#c4abff'\\n  tertiary: '#ffeae8'\\n  on-tertiary: '#68000a'\\n  tertiary-container: '#ffc4bf'\\n  on-tertiary-container: '#b31420'\\n  error: '#ffb4ab'\\n  on-error: '#690005'\\n  error-container: '#93000a'\\n  on-error-container: '#ffdad6'\\n  primary-fixed: '#b2f746'\\n  primary-fixed-dim: '#98da27'\\n  on-primary-fixed: '#121f00'\\n  on-primary-fixed-variant: '#334f00'\\n  secondary-fixed: '#e9ddff'\\n  secondary-fixed-dim: '#d0bcff'\\n  on-secondary-fixed: '#23005c'\\n  on-secondary-fixed-variant: '#5516be'\\n  tertiary-fixed: '#ffdad7'\\n  tertiary-fixed-dim: '#ffb3ad'\\n  on-tertiary-fixed: '#410004'\\n  on-tertiary-fixed-variant: '#930013'\\n  background: '#131317'\\n  on-background: '#e4e1e7'\\n  surface-variant: '#353439'\\ntypography:\\n  display-lg:\\n    fontFamily: DM Sans\\n    fontSize: 48px\\n    fontWeight: '700'\\n    lineHeight: 56px\\n    letterSpacing: -0.02em\\n  headline-md:\\n    fontFamily: DM Sans\\n    fontSize: 32px\\n    fontWeight: '600'\\n    lineHeight: 40px\\n    letterSpacing: -0.01em\\n  headline-md-mobile:\\n    fontFamily: DM Sans\\n    fontSize: 24px\\n    fontWeight: '600'\\n    lineHeight: 32px\\n  title-sm:\\n    fontFamily: DM Sans\\n    fontSize: 18px\\n    fontWeight: '600'\\n    lineHeight: 24px\\n  body-md:\\n    fontFamily: DM Sans\\n    fontSize: 16px\\n    fontWeight: '400'\\n    lineHeight: 24px\\n  code-sm:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 14px\\n    fontWeight: '400'\\n    lineHeight: 20px\\n  label-caps:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 12px\\n    fontWeight: '600'\\n    lineHeight: 16px\\n    letterSpacing: 0.05em\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  container-padding: 1.5rem\\n  gutter: 1rem\\n  stack-sm: 0.5rem\\n  stack-md: 1rem\\n  stack-lg: 2rem\\n---\\n\\n## Brand & Style\\nThe design system is engineered for \\\"hacker-premium\\\" high-density environments. It targets a sophisticated audience of Turkish developers and DevOps engineers who require rapid information processing and mission-critical CI/CD oversight. \\n\\nThe aesthetic is a fusion of **Minimalism** and **Glassmorphism**, set against a deep, technical backdrop. It prioritizes clarity over decoration, using vibrant neon accents to signal state changes and code health. The interface should feel like a high-end command center—precise, dark-first, and highly responsive. All interactions utilize a 200ms transition curve to maintain a sense of fluid, mechanical speed.\\n\\n## Colors\\nThe palette is rooted in a \\\"Graphite\\\" base (#16161A) to reduce eye strain during extended coding sessions. \\n- **Primary (Neon Lime):** Reserved for high-priority actions (Commit, Merge, Deploy) and success states. It represents the \\\"green light\\\" of passing tests.\\n- **Secondary (Electric Violet):** Dedicated to the CI/CD pipeline, automation logic, and complex data visualization nodes.\\n- **Tertiary (Alert Red):** Used strictly for merge conflicts, failed builds, and destructive actions.\\n- **Surface (Deep Slate):** Applied to cards and containers with semi-transparent properties for depth.\\n\\n## Typography\\nTypography reflects the duality of the platform: human-readable strategy and machine-readable execution.\\n- **DM Sans** is the primary driver for navigation, headers, and UI labels, providing a modern, approachable face to the product.\\n- **IBM Plex Mono** is the technical workhorse. It is used for all code snippets, git hashes, branch names, and terminal outputs. \\n\\nIn the Turkish locale, ensure the specific character cases (such as \\\"İ/i\\\" and \\\"I/ı\\\") are handled with correct OpenType features. Titles utilize tighter tracking for a more compact, authoritative feel.\\n\\n## Layout & Spacing\\nThis system employs a strict **12-column fluid grid** for desktop, collapsing to 4 columns on mobile. \\n- **Density:** The layout is high-density, utilizing a base-4 vertical rhythm. \\n- **Margins:** Main application containers use 24px (1.5rem) padding. \\n- **Grid:** Use a 16px gutter between columns. \\n- **Reflow:** On tablet viewports, sidebars should collapse into icons to preserve the horizontal space required for code diffs. Components should prioritize horizontal stacking for data-rich attributes.\\n\\n## Elevation & Depth\\nDepth is achieved through **Glassmorphism** rather than traditional drop shadows. \\n- **Backgrounds:** Use a subtle mesh gradient behind the main content area to create visual interest.\\n- **Surfaces:** Cards use the Deep Slate (#2A2A35) at 80% opacity with a 12px backdrop blur.\\n- **Borders:** Containers feature a 1px inner stroke (border-white/10) to define edges against the dark background.\\n- **Active Elevation:** When a card is hovered, increase its border-opacity and add a subtle glow using the Secondary Accent color (Electric Violet) at a very low spread.\\n\\n## Shapes\\nThe design system uses a **Rounded** (0.5rem base) language for standard elements, scaling to **rounded-xl** (0.75rem to 1rem) for larger surface cards and input fields. This softens the \\\"hacker\\\" aesthetic, making it feel premium and contemporary. Interactive elements like \\\"PR Collision Chips\\\" use a fully pill-shaped (rounded-full) geometry to distinguish them from structural layout blocks.\\n\\n## Components\\n- **Buttons:** Primary buttons use the Neon Lime background with black text for maximum contrast. Secondary buttons are outlined with a 1px violet stroke.\\n- **Conflict Badges:** High-contrast, monochromatic backgrounds with bold IBM Plex Mono text (e.g., \\\"HIGH SEVERITY\\\" in Red/White).\\n- **PR Collision Chips:** Small, pill-shaped indicators that appear in list views to show branch drift.\\n- **Heatmap Cells:** Square nodes used for contribution graphs, using scales of Neon Lime (Success) and Electric Violet (CI Intensity).\\n- **Inputs:** Dark backgrounds with a subtle bottom border that glows Neon Lime on focus.\\n- **Lists:** High-density rows with 8px vertical padding, separated by 1px semi-transparent borders.\\n- **Radial Graphs:** Nodes for CI intelligence visualizations should use 2px Electric Violet strokes with a soft outer glow.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#a3e635\",\"overrideSecondaryColor\":\"#8b5cf6\",\"overrideTertiaryColor\":\"#ef4444\",\"overrideNeutralColor\":\"#16161a\",\"spacingScale\":2,\"typography\":{\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"code-sm\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"display-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"48px\",\"fontWeight\":\"700\",\"lineHeight\":\"56px\",\"letterSpacing\":\"-0.02em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"600\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-md-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"32px\"},\"label-caps\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"12px\",\"fontWeight\":\"600\",\"lineHeight\":\"16px\",\"letterSpacing\":\"0.05em\"},\"title-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"600\",\"lineHeight\":\"24px\"}},\"spacing\":{\"container-padding\":\"1.5rem\",\"gutter\":\"1rem\",\"stack-lg\":\"2rem\",\"stack-md\":\"1rem\",\"stack-sm\":\"0.5rem\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"}},\"version\":\"1\"}},{\"design\":{\"screens\":[{\"screenshot\":{\"name\":\"projects/1014296600371485175/files/f87b6196a4fa4acab650567768cc77e7\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/AP1WRLuVDesPGeomLknII78dXRd78CLQ61iIqH4eKrelZAw2TspFzvFrsPrOWyrVHjG6NBRlYRN_OoH-XQL5afyXpFEaeSQRtBQflfk9uwUlPDpDzucTRsT99aPHg-vnvU8G4ggU8YoKomaBvKPndzWTv2QiViFEjff30_VvdMAhWthTtdR-ZSxvSHZYBAECXhXptfBhrhZEptxpqNThMmAhjAlmdLdBhm_73n-gtdAQF3Qzp951p7RLHoJTI0g\"},\"htmlCode\":{\"name\":\"projects/1014296600371485175/files/9e888711069f4c3295bd5dc56d406a91\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzRkNmY1YzA1NWRkYTQ5NDU5NjA5NTEyYTNmOGMzYjVjEgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhMxMDE0Mjk2NjAwMzcxNDg1MTc1&filename=&opi=96797242\",\"mimeType\":\"text/html\"},\"id\":\"1106c33bf3964d1da0b8b8588f576c78\",\"generatedBy\":\"figaro_agent\",\"width\":\"2560\",\"height\":\"2378\",\"title\":\"Intelligence Metrics Dashboard\",\"prompt\":\"PAGE 2 — METRICS DASHBOARD:\\n- Layout: 12-column grid.\\n- Dependency Blast Radius Heatmap: A grid-cols-12 layout showing repository cells. Use a color scale from Neon Lime #A3E635 to Electric Violet #8B5CF6 based on impact scores.\\n- Change Impact Score: Large data visualizations/charts showing blast radius trends.\\n- CI Failure Cascade Radar: A radial graph visualization showing affected pipeline chains.\\n- Monetization Badges: Starter/Pro/Enterprise indicators for different metrics tiers.\\n- Typography: IBM Plex Mono for all data points and grid values. p-6 padding on all containers.\",\"name\":\"projects/1014296600371485175/screens/1106c33bf3964d1da0b8b8588f576c78\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#a3e635\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#131317\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#303034\",\"inverse_primary\":\"#446900\",\"inverse_surface\":\"#e4e1e7\",\"on_background\":\"#e4e1e7\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#213600\",\"on_primary_container\":\"#416400\",\"on_primary_fixed\":\"#121f00\",\"on_primary_fixed_variant\":\"#334f00\",\"on_secondary\":\"#3c0091\",\"on_secondary_container\":\"#c4abff\",\"on_secondary_fixed\":\"#23005c\",\"on_secondary_fixed_variant\":\"#5516be\",\"on_surface\":\"#e4e1e7\",\"on_surface_variant\":\"#c2cab0\",\"on_tertiary\":\"#68000a\",\"on_tertiary_container\":\"#b31420\",\"on_tertiary_fixed\":\"#410004\",\"on_tertiary_fixed_variant\":\"#930013\",\"outline\":\"#8c947c\",\"outline_variant\":\"#424936\",\"primary\":\"#ccff80\",\"primary_container\":\"#a3e635\",\"primary_fixed\":\"#b2f746\",\"primary_fixed_dim\":\"#98da27\",\"secondary\":\"#d0bcff\",\"secondary_container\":\"#571bc1\",\"secondary_fixed\":\"#e9ddff\",\"secondary_fixed_dim\":\"#d0bcff\",\"surface\":\"#131317\",\"surface_bright\":\"#39393d\",\"surface_container\":\"#1f1f23\",\"surface_container_high\":\"#2a292e\",\"surface_container_highest\":\"#353439\",\"surface_container_low\":\"#1b1b1f\",\"surface_container_lowest\":\"#0e0e12\",\"surface_dim\":\"#131317\",\"surface_tint\":\"#98da27\",\"surface_variant\":\"#353439\",\"tertiary\":\"#ffeae8\",\"tertiary_container\":\"#ffc4bf\",\"tertiary_fixed\":\"#ffdad7\",\"tertiary_fixed_dim\":\"#ffb3ad\"},\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#a3e635\",\"overrideSecondaryColor\":\"#8b5cf6\",\"overrideTertiaryColor\":\"#ef4444\",\"overrideNeutralColor\":\"#16161a\",\"spacingScale\":2,\"typography\":{\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"code-sm\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"display-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"48px\",\"fontWeight\":\"700\",\"lineHeight\":\"56px\",\"letterSpacing\":\"-0.02em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"600\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-md-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"32px\"},\"label-caps\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"12px\",\"fontWeight\":\"600\",\"lineHeight\":\"16px\",\"letterSpacing\":\"0.05em\"},\"title-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"600\",\"lineHeight\":\"24px\"}},\"spacing\":{\"container-padding\":\"1.5rem\",\"gutter\":\"1rem\",\"stack-lg\":\"2rem\",\"stack-md\":\"1rem\",\"stack-sm\":\"0.5rem\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"},\"deviceType\":\"DESKTOP\",\"screenType\":\"DESIGN\",\"screenMetadata\":{\"agentType\":\"PRO_AGENT\",\"status\":\"COMPLETE\"},\"designSystem\":{\"name\":\"assets/a025bc3b96894b9d9b6fe44c1de165fb\",\"designSystem\":{\"displayName\":\"Forge Intelligence\",\"styleGuidelines\":\"## Brand & Style\\nThe design system is engineered for \\\"hacker-premium\\\" high-density environments. It targets a sophisticated audience of Turkish developers and DevOps engineers who require rapid information processing and mission-critical CI/CD oversight. \\n\\nThe aesthetic is a fusion of **Minimalism** and **Glassmorphism**, set against a deep, technical backdrop. It prioritizes clarity over decoration, using vibrant neon accents to signal state changes and code health. The interface should feel like a high-end command center—precise, dark-first, and highly responsive. All interactions utilize a 200ms transition curve to maintain a sense of fluid, mechanical speed.\\n\\n## Layout & Spacing\\nThis system employs a strict **12-column fluid grid** for desktop, collapsing to 4 columns on mobile. \\n- **Density:** The layout is high-density, utilizing a base-4 vertical rhythm. \\n- **Margins:** Main application containers use 24px (1.5rem) padding. \\n- **Grid:** Use a 16px gutter between columns. \\n- **Reflow:** On tablet viewports, sidebars should collapse into icons to preserve the horizontal space required for code diffs. Components should prioritize horizontal stacking for data-rich attributes.\\n\\n## Elevation & Depth\\nDepth is achieved through **Glassmorphism** rather than traditional drop shadows. \\n- **Backgrounds:** Use a subtle mesh gradient behind the main content area to create visual interest.\\n- **Surfaces:** Cards use the Deep Slate (#2A2A35) at 80% opacity with a 12px backdrop blur.\\n- **Borders:** Containers feature a 1px inner stroke (border-white/10) to define edges against the dark background.\\n- **Active Elevation:** When a card is hovered, increase its border-opacity and add a subtle glow using the Secondary Accent color (Electric Violet) at a very low spread.\\n\\n## Components\\n- **Buttons:** Primary buttons use the Neon Lime background with black text for maximum contrast. Secondary buttons are outlined with a 1px violet stroke.\\n- **Conflict Badges:** High-contrast, monochromatic backgrounds with bold IBM Plex Mono text (e.g., \\\"HIGH SEVERITY\\\" in Red/White).\\n- **PR Collision Chips:** Small, pill-shaped indicators that appear in list views to show branch drift.\\n- **Heatmap Cells:** Square nodes used for contribution graphs, using scales of Neon Lime (Success) and Electric Violet (CI Intensity).\\n- **Inputs:** Dark backgrounds with a subtle bottom border that glows Neon Lime on focus.\\n- **Lists:** High-density rows with 8px vertical padding, separated by 1px semi-transparent borders.\\n- **Radial Graphs:** Nodes for CI intelligence visualizations should use 2px Electric Violet strokes with a soft outer glow.\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#a3e635\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#131317\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#303034\",\"inverse_primary\":\"#446900\",\"inverse_surface\":\"#e4e1e7\",\"on_background\":\"#e4e1e7\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#213600\",\"on_primary_container\":\"#416400\",\"on_primary_fixed\":\"#121f00\",\"on_primary_fixed_variant\":\"#334f00\",\"on_secondary\":\"#3c0091\",\"on_secondary_container\":\"#c4abff\",\"on_secondary_fixed\":\"#23005c\",\"on_secondary_fixed_variant\":\"#5516be\",\"on_surface\":\"#e4e1e7\",\"on_surface_variant\":\"#c2cab0\",\"on_tertiary\":\"#68000a\",\"on_tertiary_container\":\"#b31420\",\"on_tertiary_fixed\":\"#410004\",\"on_tertiary_fixed_variant\":\"#930013\",\"outline\":\"#8c947c\",\"outline_variant\":\"#424936\",\"primary\":\"#ccff80\",\"primary_container\":\"#a3e635\",\"primary_fixed\":\"#b2f746\",\"primary_fixed_dim\":\"#98da27\",\"secondary\":\"#d0bcff\",\"secondary_container\":\"#571bc1\",\"secondary_fixed\":\"#e9ddff\",\"secondary_fixed_dim\":\"#d0bcff\",\"surface\":\"#131317\",\"surface_bright\":\"#39393d\",\"surface_container\":\"#1f1f23\",\"surface_container_high\":\"#2a292e\",\"surface_container_highest\":\"#353439\",\"surface_container_low\":\"#1b1b1f\",\"surface_container_lowest\":\"#0e0e12\",\"surface_dim\":\"#131317\",\"surface_tint\":\"#98da27\",\"surface_variant\":\"#353439\",\"tertiary\":\"#ffeae8\",\"tertiary_container\":\"#ffc4bf\",\"tertiary_fixed\":\"#ffdad7\",\"tertiary_fixed_dim\":\"#ffb3ad\"},\"designMd\":\"---\\nname: Forge Intelligence\\ncolors:\\n  surface: '#131317'\\n  surface-dim: '#131317'\\n  surface-bright: '#39393d'\\n  surface-container-lowest: '#0e0e12'\\n  surface-container-low: '#1b1b1f'\\n  surface-container: '#1f1f23'\\n  surface-container-high: '#2a292e'\\n  surface-container-highest: '#353439'\\n  on-surface: '#e4e1e7'\\n  on-surface-variant: '#c2cab0'\\n  inverse-surface: '#e4e1e7'\\n  inverse-on-surface: '#303034'\\n  outline: '#8c947c'\\n  outline-variant: '#424936'\\n  surface-tint: '#98da27'\\n  primary: '#ccff80'\\n  on-primary: '#213600'\\n  primary-container: '#a3e635'\\n  on-primary-container: '#416400'\\n  inverse-primary: '#446900'\\n  secondary: '#d0bcff'\\n  on-secondary: '#3c0091'\\n  secondary-container: '#571bc1'\\n  on-secondary-container: '#c4abff'\\n  tertiary: '#ffeae8'\\n  on-tertiary: '#68000a'\\n  tertiary-container: '#ffc4bf'\\n  on-tertiary-container: '#b31420'\\n  error: '#ffb4ab'\\n  on-error: '#690005'\\n  error-container: '#93000a'\\n  on-error-container: '#ffdad6'\\n  primary-fixed: '#b2f746'\\n  primary-fixed-dim: '#98da27'\\n  on-primary-fixed: '#121f00'\\n  on-primary-fixed-variant: '#334f00'\\n  secondary-fixed: '#e9ddff'\\n  secondary-fixed-dim: '#d0bcff'\\n  on-secondary-fixed: '#23005c'\\n  on-secondary-fixed-variant: '#5516be'\\n  tertiary-fixed: '#ffdad7'\\n  tertiary-fixed-dim: '#ffb3ad'\\n  on-tertiary-fixed: '#410004'\\n  on-tertiary-fixed-variant: '#930013'\\n  background: '#131317'\\n  on-background: '#e4e1e7'\\n  surface-variant: '#353439'\\ntypography:\\n  display-lg:\\n    fontFamily: DM Sans\\n    fontSize: 48px\\n    fontWeight: '700'\\n    lineHeight: 56px\\n    letterSpacing: -0.02em\\n  headline-md:\\n    fontFamily: DM Sans\\n    fontSize: 32px\\n    fontWeight: '600'\\n    lineHeight: 40px\\n    letterSpacing: -0.01em\\n  headline-md-mobile:\\n    fontFamily: DM Sans\\n    fontSize: 24px\\n    fontWeight: '600'\\n    lineHeight: 32px\\n  title-sm:\\n    fontFamily: DM Sans\\n    fontSize: 18px\\n    fontWeight: '600'\\n    lineHeight: 24px\\n  body-md:\\n    fontFamily: DM Sans\\n    fontSize: 16px\\n    fontWeight: '400'\\n    lineHeight: 24px\\n  code-sm:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 14px\\n    fontWeight: '400'\\n    lineHeight: 20px\\n  label-caps:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 12px\\n    fontWeight: '600'\\n    lineHeight: 16px\\n    letterSpacing: 0.05em\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  container-padding: 1.5rem\\n  gutter: 1rem\\n  stack-sm: 0.5rem\\n  stack-md: 1rem\\n  stack-lg: 2rem\\n---\\n\\n## Brand & Style\\nThe design system is engineered for \\\"hacker-premium\\\" high-density environments. It targets a sophisticated audience of Turkish developers and DevOps engineers who require rapid information processing and mission-critical CI/CD oversight. \\n\\nThe aesthetic is a fusion of **Minimalism** and **Glassmorphism**, set against a deep, technical backdrop. It prioritizes clarity over decoration, using vibrant neon accents to signal state changes and code health. The interface should feel like a high-end command center—precise, dark-first, and highly responsive. All interactions utilize a 200ms transition curve to maintain a sense of fluid, mechanical speed.\\n\\n## Colors\\nThe palette is rooted in a \\\"Graphite\\\" base (#16161A) to reduce eye strain during extended coding sessions. \\n- **Primary (Neon Lime):** Reserved for high-priority actions (Commit, Merge, Deploy) and success states. It represents the \\\"green light\\\" of passing tests.\\n- **Secondary (Electric Violet):** Dedicated to the CI/CD pipeline, automation logic, and complex data visualization nodes.\\n- **Tertiary (Alert Red):** Used strictly for merge conflicts, failed builds, and destructive actions.\\n- **Surface (Deep Slate):** Applied to cards and containers with semi-transparent properties for depth.\\n\\n## Typography\\nTypography reflects the duality of the platform: human-readable strategy and machine-readable execution.\\n- **DM Sans** is the primary driver for navigation, headers, and UI labels, providing a modern, approachable face to the product.\\n- **IBM Plex Mono** is the technical workhorse. It is used for all code snippets, git hashes, branch names, and terminal outputs. \\n\\nIn the Turkish locale, ensure the specific character cases (such as \\\"İ/i\\\" and \\\"I/ı\\\") are handled with correct OpenType features. Titles utilize tighter tracking for a more compact, authoritative feel.\\n\\n## Layout & Spacing\\nThis system employs a strict **12-column fluid grid** for desktop, collapsing to 4 columns on mobile. \\n- **Density:** The layout is high-density, utilizing a base-4 vertical rhythm. \\n- **Margins:** Main application containers use 24px (1.5rem) padding. \\n- **Grid:** Use a 16px gutter between columns. \\n- **Reflow:** On tablet viewports, sidebars should collapse into icons to preserve the horizontal space required for code diffs. Components should prioritize horizontal stacking for data-rich attributes.\\n\\n## Elevation & Depth\\nDepth is achieved through **Glassmorphism** rather than traditional drop shadows. \\n- **Backgrounds:** Use a subtle mesh gradient behind the main content area to create visual interest.\\n- **Surfaces:** Cards use the Deep Slate (#2A2A35) at 80% opacity with a 12px backdrop blur.\\n- **Borders:** Containers feature a 1px inner stroke (border-white/10) to define edges against the dark background.\\n- **Active Elevation:** When a card is hovered, increase its border-opacity and add a subtle glow using the Secondary Accent color (Electric Violet) at a very low spread.\\n\\n## Shapes\\nThe design system uses a **Rounded** (0.5rem base) language for standard elements, scaling to **rounded-xl** (0.75rem to 1rem) for larger surface cards and input fields. This softens the \\\"hacker\\\" aesthetic, making it feel premium and contemporary. Interactive elements like \\\"PR Collision Chips\\\" use a fully pill-shaped (rounded-full) geometry to distinguish them from structural layout blocks.\\n\\n## Components\\n- **Buttons:** Primary buttons use the Neon Lime background with black text for maximum contrast. Secondary buttons are outlined with a 1px violet stroke.\\n- **Conflict Badges:** High-contrast, monochromatic backgrounds with bold IBM Plex Mono text (e.g., \\\"HIGH SEVERITY\\\" in Red/White).\\n- **PR Collision Chips:** Small, pill-shaped indicators that appear in list views to show branch drift.\\n- **Heatmap Cells:** Square nodes used for contribution graphs, using scales of Neon Lime (Success) and Electric Violet (CI Intensity).\\n- **Inputs:** Dark backgrounds with a subtle bottom border that glows Neon Lime on focus.\\n- **Lists:** High-density rows with 8px vertical padding, separated by 1px semi-transparent borders.\\n- **Radial Graphs:** Nodes for CI intelligence visualizations should use 2px Electric Violet strokes with a soft outer glow.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#a3e635\",\"overrideSecondaryColor\":\"#8b5cf6\",\"overrideTertiaryColor\":\"#ef4444\",\"overrideNeutralColor\":\"#16161a\",\"spacingScale\":2,\"typography\":{\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"code-sm\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"display-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"48px\",\"fontWeight\":\"700\",\"lineHeight\":\"56px\",\"letterSpacing\":\"-0.02em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"600\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-md-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"32px\"},\"label-caps\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"12px\",\"fontWeight\":\"600\",\"lineHeight\":\"16px\",\"letterSpacing\":\"0.05em\"},\"title-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"600\",\"lineHeight\":\"24px\"}},\"spacing\":{\"container-padding\":\"1.5rem\",\"gutter\":\"1rem\",\"stack-lg\":\"2rem\",\"stack-md\":\"1rem\",\"stack-sm\":\"0.5rem\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"}},\"version\":\"1\"}},{\"screenshot\":{\"name\":\"projects/1014296600371485175/files/84a1c219b2f046d3a7b84b5c9fda0781\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/AP1WRLsJvfOr1x1UxllmksQKXHsLSUpYtum6H76Ei8U07yRIPQPsiV7LtBM7B-3sFPE_i36z1wUtL85_n8KgdhIjU-Dj16vuu_OqbRZVCMPA57kH_MAEuCwhG_ylAyAqSCOtu7kv3JNCBhhJPa-vhwG9BM9QChlBHbDGgPWAwDtaE3BOfflpLE1ZcQVkP45dZPsCJYv8S7NX7ABYtlrYJHjbvwFDzqOS7jP7OTkNVR850JvzdE-exYPo35pnXQ\"},\"htmlCode\":{\"name\":\"projects/1014296600371485175/files/cc5aaf00a3f54e1c91d79f030a679c19\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2I2NGFlMWJmYTM3YjQyZDQ4ZjFlNDkwNTA4NThkMjcyEgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhMxMDE0Mjk2NjAwMzcxNDg1MTc1&filename=&opi=96797242\",\"mimeType\":\"text/html\"},\"id\":\"f868048557e34c2a96b6d1ae54f13948\",\"generatedBy\":\"figaro_agent\",\"width\":\"2560\",\"height\":\"2048\",\"title\":\"RepoForge Workspace\",\"prompt\":\"PAGE 1 — MAIN WORKSPACE: \\n- Layout: Left sidebar (SideNavBar), top nav (TopNavBar), and 12-column center repository panel.\\n- Center Panel: List of active repositories with commit history.\\n- Merge Conflict Inbox: A dedicated section with p-6 padding and rounded-xl cards. Include conflict severity badges, PR collision chips, and branch drift indicators.\\n- Commit Inspector Drawer: A right-side slide-out panel (visible or partially open) showing commit metadata in IBM Plex Mono.\\n- Style: Graphite #16161A background, glassmorphism cards #2A2A35, Neon Lime #A3E635 accents. High-density technical UI.\",\"name\":\"projects/1014296600371485175/screens/f868048557e34c2a96b6d1ae54f13948\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#a3e635\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#131317\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#303034\",\"inverse_primary\":\"#446900\",\"inverse_surface\":\"#e4e1e7\",\"on_background\":\"#e4e1e7\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#213600\",\"on_primary_container\":\"#416400\",\"on_primary_fixed\":\"#121f00\",\"on_primary_fixed_variant\":\"#334f00\",\"on_secondary\":\"#3c0091\",\"on_secondary_container\":\"#c4abff\",\"on_secondary_fixed\":\"#23005c\",\"on_secondary_fixed_variant\":\"#5516be\",\"on_surface\":\"#e4e1e7\",\"on_surface_variant\":\"#c2cab0\",\"on_tertiary\":\"#68000a\",\"on_tertiary_container\":\"#b31420\",\"on_tertiary_fixed\":\"#410004\",\"on_tertiary_fixed_variant\":\"#930013\",\"outline\":\"#8c947c\",\"outline_variant\":\"#424936\",\"primary\":\"#ccff80\",\"primary_container\":\"#a3e635\",\"primary_fixed\":\"#b2f746\",\"primary_fixed_dim\":\"#98da27\",\"secondary\":\"#d0bcff\",\"secondary_container\":\"#571bc1\",\"secondary_fixed\":\"#e9ddff\",\"secondary_fixed_dim\":\"#d0bcff\",\"surface\":\"#131317\",\"surface_bright\":\"#39393d\",\"surface_container\":\"#1f1f23\",\"surface_container_high\":\"#2a292e\",\"surface_container_highest\":\"#353439\",\"surface_container_low\":\"#1b1b1f\",\"surface_container_lowest\":\"#0e0e12\",\"surface_dim\":\"#131317\",\"surface_tint\":\"#98da27\",\"surface_variant\":\"#353439\",\"tertiary\":\"#ffeae8\",\"tertiary_container\":\"#ffc4bf\",\"tertiary_fixed\":\"#ffdad7\",\"tertiary_fixed_dim\":\"#ffb3ad\"},\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#a3e635\",\"overrideSecondaryColor\":\"#8b5cf6\",\"overrideTertiaryColor\":\"#ef4444\",\"overrideNeutralColor\":\"#16161a\",\"spacingScale\":2,\"typography\":{\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"code-sm\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"display-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"48px\",\"fontWeight\":\"700\",\"lineHeight\":\"56px\",\"letterSpacing\":\"-0.02em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"600\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-md-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"32px\"},\"label-caps\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"12px\",\"fontWeight\":\"600\",\"lineHeight\":\"16px\",\"letterSpacing\":\"0.05em\"},\"title-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"600\",\"lineHeight\":\"24px\"}},\"spacing\":{\"container-padding\":\"1.5rem\",\"gutter\":\"1rem\",\"stack-lg\":\"2rem\",\"stack-md\":\"1rem\",\"stack-sm\":\"0.5rem\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"},\"deviceType\":\"DESKTOP\",\"screenType\":\"DESIGN\",\"screenMetadata\":{\"agentType\":\"PRO_AGENT\",\"status\":\"COMPLETE\"},\"designSystem\":{\"name\":\"assets/a025bc3b96894b9d9b6fe44c1de165fb\",\"designSystem\":{\"displayName\":\"Forge Intelligence\",\"styleGuidelines\":\"## Brand & Style\\nThe design system is engineered for \\\"hacker-premium\\\" high-density environments. It targets a sophisticated audience of Turkish developers and DevOps engineers who require rapid information processing and mission-critical CI/CD oversight. \\n\\nThe aesthetic is a fusion of **Minimalism** and **Glassmorphism**, set against a deep, technical backdrop. It prioritizes clarity over decoration, using vibrant neon accents to signal state changes and code health. The interface should feel like a high-end command center—precise, dark-first, and highly responsive. All interactions utilize a 200ms transition curve to maintain a sense of fluid, mechanical speed.\\n\\n## Layout & Spacing\\nThis system employs a strict **12-column fluid grid** for desktop, collapsing to 4 columns on mobile. \\n- **Density:** The layout is high-density, utilizing a base-4 vertical rhythm. \\n- **Margins:** Main application containers use 24px (1.5rem) padding. \\n- **Grid:** Use a 16px gutter between columns. \\n- **Reflow:** On tablet viewports, sidebars should collapse into icons to preserve the horizontal space required for code diffs. Components should prioritize horizontal stacking for data-rich attributes.\\n\\n## Elevation & Depth\\nDepth is achieved through **Glassmorphism** rather than traditional drop shadows. \\n- **Backgrounds:** Use a subtle mesh gradient behind the main content area to create visual interest.\\n- **Surfaces:** Cards use the Deep Slate (#2A2A35) at 80% opacity with a 12px backdrop blur.\\n- **Borders:** Containers feature a 1px inner stroke (border-white/10) to define edges against the dark background.\\n- **Active Elevation:** When a card is hovered, increase its border-opacity and add a subtle glow using the Secondary Accent color (Electric Violet) at a very low spread.\\n\\n## Components\\n- **Buttons:** Primary buttons use the Neon Lime background with black text for maximum contrast. Secondary buttons are outlined with a 1px violet stroke.\\n- **Conflict Badges:** High-contrast, monochromatic backgrounds with bold IBM Plex Mono text (e.g., \\\"HIGH SEVERITY\\\" in Red/White).\\n- **PR Collision Chips:** Small, pill-shaped indicators that appear in list views to show branch drift.\\n- **Heatmap Cells:** Square nodes used for contribution graphs, using scales of Neon Lime (Success) and Electric Violet (CI Intensity).\\n- **Inputs:** Dark backgrounds with a subtle bottom border that glows Neon Lime on focus.\\n- **Lists:** High-density rows with 8px vertical padding, separated by 1px semi-transparent borders.\\n- **Radial Graphs:** Nodes for CI intelligence visualizations should use 2px Electric Violet strokes with a soft outer glow.\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#a3e635\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#131317\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#303034\",\"inverse_primary\":\"#446900\",\"inverse_surface\":\"#e4e1e7\",\"on_background\":\"#e4e1e7\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#213600\",\"on_primary_container\":\"#416400\",\"on_primary_fixed\":\"#121f00\",\"on_primary_fixed_variant\":\"#334f00\",\"on_secondary\":\"#3c0091\",\"on_secondary_container\":\"#c4abff\",\"on_secondary_fixed\":\"#23005c\",\"on_secondary_fixed_variant\":\"#5516be\",\"on_surface\":\"#e4e1e7\",\"on_surface_variant\":\"#c2cab0\",\"on_tertiary\":\"#68000a\",\"on_tertiary_container\":\"#b31420\",\"on_tertiary_fixed\":\"#410004\",\"on_tertiary_fixed_variant\":\"#930013\",\"outline\":\"#8c947c\",\"outline_variant\":\"#424936\",\"primary\":\"#ccff80\",\"primary_container\":\"#a3e635\",\"primary_fixed\":\"#b2f746\",\"primary_fixed_dim\":\"#98da27\",\"secondary\":\"#d0bcff\",\"secondary_container\":\"#571bc1\",\"secondary_fixed\":\"#e9ddff\",\"secondary_fixed_dim\":\"#d0bcff\",\"surface\":\"#131317\",\"surface_bright\":\"#39393d\",\"surface_container\":\"#1f1f23\",\"surface_container_high\":\"#2a292e\",\"surface_container_highest\":\"#353439\",\"surface_container_low\":\"#1b1b1f\",\"surface_container_lowest\":\"#0e0e12\",\"surface_dim\":\"#131317\",\"surface_tint\":\"#98da27\",\"surface_variant\":\"#353439\",\"tertiary\":\"#ffeae8\",\"tertiary_container\":\"#ffc4bf\",\"tertiary_fixed\":\"#ffdad7\",\"tertiary_fixed_dim\":\"#ffb3ad\"},\"designMd\":\"---\\nname: Forge Intelligence\\ncolors:\\n  surface: '#131317'\\n  surface-dim: '#131317'\\n  surface-bright: '#39393d'\\n  surface-container-lowest: '#0e0e12'\\n  surface-container-low: '#1b1b1f'\\n  surface-container: '#1f1f23'\\n  surface-container-high: '#2a292e'\\n  surface-container-highest: '#353439'\\n  on-surface: '#e4e1e7'\\n  on-surface-variant: '#c2cab0'\\n  inverse-surface: '#e4e1e7'\\n  inverse-on-surface: '#303034'\\n  outline: '#8c947c'\\n  outline-variant: '#424936'\\n  surface-tint: '#98da27'\\n  primary: '#ccff80'\\n  on-primary: '#213600'\\n  primary-container: '#a3e635'\\n  on-primary-container: '#416400'\\n  inverse-primary: '#446900'\\n  secondary: '#d0bcff'\\n  on-secondary: '#3c0091'\\n  secondary-container: '#571bc1'\\n  on-secondary-container: '#c4abff'\\n  tertiary: '#ffeae8'\\n  on-tertiary: '#68000a'\\n  tertiary-container: '#ffc4bf'\\n  on-tertiary-container: '#b31420'\\n  error: '#ffb4ab'\\n  on-error: '#690005'\\n  error-container: '#93000a'\\n  on-error-container: '#ffdad6'\\n  primary-fixed: '#b2f746'\\n  primary-fixed-dim: '#98da27'\\n  on-primary-fixed: '#121f00'\\n  on-primary-fixed-variant: '#334f00'\\n  secondary-fixed: '#e9ddff'\\n  secondary-fixed-dim: '#d0bcff'\\n  on-secondary-fixed: '#23005c'\\n  on-secondary-fixed-variant: '#5516be'\\n  tertiary-fixed: '#ffdad7'\\n  tertiary-fixed-dim: '#ffb3ad'\\n  on-tertiary-fixed: '#410004'\\n  on-tertiary-fixed-variant: '#930013'\\n  background: '#131317'\\n  on-background: '#e4e1e7'\\n  surface-variant: '#353439'\\ntypography:\\n  display-lg:\\n    fontFamily: DM Sans\\n    fontSize: 48px\\n    fontWeight: '700'\\n    lineHeight: 56px\\n    letterSpacing: -0.02em\\n  headline-md:\\n    fontFamily: DM Sans\\n    fontSize: 32px\\n    fontWeight: '600'\\n    lineHeight: 40px\\n    letterSpacing: -0.01em\\n  headline-md-mobile:\\n    fontFamily: DM Sans\\n    fontSize: 24px\\n    fontWeight: '600'\\n    lineHeight: 32px\\n  title-sm:\\n    fontFamily: DM Sans\\n    fontSize: 18px\\n    fontWeight: '600'\\n    lineHeight: 24px\\n  body-md:\\n    fontFamily: DM Sans\\n    fontSize: 16px\\n    fontWeight: '400'\\n    lineHeight: 24px\\n  code-sm:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 14px\\n    fontWeight: '400'\\n    lineHeight: 20px\\n  label-caps:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 12px\\n    fontWeight: '600'\\n    lineHeight: 16px\\n    letterSpacing: 0.05em\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  container-padding: 1.5rem\\n  gutter: 1rem\\n  stack-sm: 0.5rem\\n  stack-md: 1rem\\n  stack-lg: 2rem\\n---\\n\\n## Brand & Style\\nThe design system is engineered for \\\"hacker-premium\\\" high-density environments. It targets a sophisticated audience of Turkish developers and DevOps engineers who require rapid information processing and mission-critical CI/CD oversight. \\n\\nThe aesthetic is a fusion of **Minimalism** and **Glassmorphism**, set against a deep, technical backdrop. It prioritizes clarity over decoration, using vibrant neon accents to signal state changes and code health. The interface should feel like a high-end command center—precise, dark-first, and highly responsive. All interactions utilize a 200ms transition curve to maintain a sense of fluid, mechanical speed.\\n\\n## Colors\\nThe palette is rooted in a \\\"Graphite\\\" base (#16161A) to reduce eye strain during extended coding sessions. \\n- **Primary (Neon Lime):** Reserved for high-priority actions (Commit, Merge, Deploy) and success states. It represents the \\\"green light\\\" of passing tests.\\n- **Secondary (Electric Violet):** Dedicated to the CI/CD pipeline, automation logic, and complex data visualization nodes.\\n- **Tertiary (Alert Red):** Used strictly for merge conflicts, failed builds, and destructive actions.\\n- **Surface (Deep Slate):** Applied to cards and containers with semi-transparent properties for depth.\\n\\n## Typography\\nTypography reflects the duality of the platform: human-readable strategy and machine-readable execution.\\n- **DM Sans** is the primary driver for navigation, headers, and UI labels, providing a modern, approachable face to the product.\\n- **IBM Plex Mono** is the technical workhorse. It is used for all code snippets, git hashes, branch names, and terminal outputs. \\n\\nIn the Turkish locale, ensure the specific character cases (such as \\\"İ/i\\\" and \\\"I/ı\\\") are handled with correct OpenType features. Titles utilize tighter tracking for a more compact, authoritative feel.\\n\\n## Layout & Spacing\\nThis system employs a strict **12-column fluid grid** for desktop, collapsing to 4 columns on mobile. \\n- **Density:** The layout is high-density, utilizing a base-4 vertical rhythm. \\n- **Margins:** Main application containers use 24px (1.5rem) padding. \\n- **Grid:** Use a 16px gutter between columns. \\n- **Reflow:** On tablet viewports, sidebars should collapse into icons to preserve the horizontal space required for code diffs. Components should prioritize horizontal stacking for data-rich attributes.\\n\\n## Elevation & Depth\\nDepth is achieved through **Glassmorphism** rather than traditional drop shadows. \\n- **Backgrounds:** Use a subtle mesh gradient behind the main content area to create visual interest.\\n- **Surfaces:** Cards use the Deep Slate (#2A2A35) at 80% opacity with a 12px backdrop blur.\\n- **Borders:** Containers feature a 1px inner stroke (border-white/10) to define edges against the dark background.\\n- **Active Elevation:** When a card is hovered, increase its border-opacity and add a subtle glow using the Secondary Accent color (Electric Violet) at a very low spread.\\n\\n## Shapes\\nThe design system uses a **Rounded** (0.5rem base) language for standard elements, scaling to **rounded-xl** (0.75rem to 1rem) for larger surface cards and input fields. This softens the \\\"hacker\\\" aesthetic, making it feel premium and contemporary. Interactive elements like \\\"PR Collision Chips\\\" use a fully pill-shaped (rounded-full) geometry to distinguish them from structural layout blocks.\\n\\n## Components\\n- **Buttons:** Primary buttons use the Neon Lime background with black text for maximum contrast. Secondary buttons are outlined with a 1px violet stroke.\\n- **Conflict Badges:** High-contrast, monochromatic backgrounds with bold IBM Plex Mono text (e.g., \\\"HIGH SEVERITY\\\" in Red/White).\\n- **PR Collision Chips:** Small, pill-shaped indicators that appear in list views to show branch drift.\\n- **Heatmap Cells:** Square nodes used for contribution graphs, using scales of Neon Lime (Success) and Electric Violet (CI Intensity).\\n- **Inputs:** Dark backgrounds with a subtle bottom border that glows Neon Lime on focus.\\n- **Lists:** High-density rows with 8px vertical padding, separated by 1px semi-transparent borders.\\n- **Radial Graphs:** Nodes for CI intelligence visualizations should use 2px Electric Violet strokes with a soft outer glow.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#a3e635\",\"overrideSecondaryColor\":\"#8b5cf6\",\"overrideTertiaryColor\":\"#ef4444\",\"overrideNeutralColor\":\"#16161a\",\"spacingScale\":2,\"typography\":{\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"code-sm\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"display-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"48px\",\"fontWeight\":\"700\",\"lineHeight\":\"56px\",\"letterSpacing\":\"-0.02em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"600\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-md-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"32px\"},\"label-caps\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"12px\",\"fontWeight\":\"600\",\"lineHeight\":\"16px\",\"letterSpacing\":\"0.05em\"},\"title-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"600\",\"lineHeight\":\"24px\"}},\"spacing\":{\"container-padding\":\"1.5rem\",\"gutter\":\"1rem\",\"stack-lg\":\"2rem\",\"stack-md\":\"1rem\",\"stack-sm\":\"0.5rem\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"}},\"version\":\"1\"}},{\"screenshot\":{\"name\":\"projects/1014296600371485175/files/3293f21389c14898883f08a825cb5e2c\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/AP1WRLtpFW498PebI0Q6iHz8wDanMnIpktusTSCbhu76oCf2hSd8r_u9HNVeyM0NOatdstcy9ngK5-ku2GzreAKz82ZN0lw4jFz8_uct9LYZzY_uvhxlgsniq_UqR9qf559K_bh0XXjbsOiE5gzL8pBfjgcw5q3wSYZ2RCFU2iJYrMFl98wyv4QE2VNLqhbaUOG9nPiC_UL3fQXwUpGmyqo52TCMuMnB-MBbqmfC23aRvB3WOepKutJV47GYYPM\"},\"htmlCode\":{\"name\":\"projects/1014296600371485175/files/e8feea7274a0417b853947e9d342b7c9\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzI3NWUxZGY4MmVhYTQ3NjI5M2NkMjY3ZWE1NzIxNDQ4EgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhMxMDE0Mjk2NjAwMzcxNDg1MTc1&filename=&opi=96797242\",\"mimeType\":\"text/html\"},\"id\":\"e225904943f440a5878e8b5c2317aea4\",\"generatedBy\":\"figaro_agent\",\"width\":\"2560\",\"height\":\"2608\",\"title\":\"Team & Enterprise Settings\",\"prompt\":\"PAGE 3 — TEAM & SETTINGS PANEL:\\n- Layout: 12-column grid with p-6 padding.\\n- Enterprise Management: List of users with roles and last active status.\\n- API Key Matrices: A table/grid showing security tokens and access levels in IBM Plex Mono.\\n- Billing Status: Enterprise tier billing summary with rounded-xl cards.\\n- Profile Workflows: Interactive settings for notification routing and CI hooks.\\n- Style: Consistent with the Graphite and Neon Lime theme. Hover transitions duration-200 on all list items and buttons.\",\"name\":\"projects/1014296600371485175/screens/e225904943f440a5878e8b5c2317aea4\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#a3e635\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#131317\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#303034\",\"inverse_primary\":\"#446900\",\"inverse_surface\":\"#e4e1e7\",\"on_background\":\"#e4e1e7\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#213600\",\"on_primary_container\":\"#416400\",\"on_primary_fixed\":\"#121f00\",\"on_primary_fixed_variant\":\"#334f00\",\"on_secondary\":\"#3c0091\",\"on_secondary_container\":\"#c4abff\",\"on_secondary_fixed\":\"#23005c\",\"on_secondary_fixed_variant\":\"#5516be\",\"on_surface\":\"#e4e1e7\",\"on_surface_variant\":\"#c2cab0\",\"on_tertiary\":\"#68000a\",\"on_tertiary_container\":\"#b31420\",\"on_tertiary_fixed\":\"#410004\",\"on_tertiary_fixed_variant\":\"#930013\",\"outline\":\"#8c947c\",\"outline_variant\":\"#424936\",\"primary\":\"#ccff80\",\"primary_container\":\"#a3e635\",\"primary_fixed\":\"#b2f746\",\"primary_fixed_dim\":\"#98da27\",\"secondary\":\"#d0bcff\",\"secondary_container\":\"#571bc1\",\"secondary_fixed\":\"#e9ddff\",\"secondary_fixed_dim\":\"#d0bcff\",\"surface\":\"#131317\",\"surface_bright\":\"#39393d\",\"surface_container\":\"#1f1f23\",\"surface_container_high\":\"#2a292e\",\"surface_container_highest\":\"#353439\",\"surface_container_low\":\"#1b1b1f\",\"surface_container_lowest\":\"#0e0e12\",\"surface_dim\":\"#131317\",\"surface_tint\":\"#98da27\",\"surface_variant\":\"#353439\",\"tertiary\":\"#ffeae8\",\"tertiary_container\":\"#ffc4bf\",\"tertiary_fixed\":\"#ffdad7\",\"tertiary_fixed_dim\":\"#ffb3ad\"},\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#a3e635\",\"overrideSecondaryColor\":\"#8b5cf6\",\"overrideTertiaryColor\":\"#ef4444\",\"overrideNeutralColor\":\"#16161a\",\"spacingScale\":2,\"typography\":{\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"code-sm\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"display-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"48px\",\"fontWeight\":\"700\",\"lineHeight\":\"56px\",\"letterSpacing\":\"-0.02em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"600\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-md-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"32px\"},\"label-caps\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"12px\",\"fontWeight\":\"600\",\"lineHeight\":\"16px\",\"letterSpacing\":\"0.05em\"},\"title-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"600\",\"lineHeight\":\"24px\"}},\"spacing\":{\"container-padding\":\"1.5rem\",\"gutter\":\"1rem\",\"stack-lg\":\"2rem\",\"stack-md\":\"1rem\",\"stack-sm\":\"0.5rem\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"},\"deviceType\":\"DESKTOP\",\"screenType\":\"DESIGN\",\"screenMetadata\":{\"agentType\":\"PRO_AGENT\",\"status\":\"COMPLETE\"},\"designSystem\":{\"name\":\"assets/a025bc3b96894b9d9b6fe44c1de165fb\",\"designSystem\":{\"displayName\":\"Forge Intelligence\",\"styleGuidelines\":\"## Brand & Style\\nThe design system is engineered for \\\"hacker-premium\\\" high-density environments. It targets a sophisticated audience of Turkish developers and DevOps engineers who require rapid information processing and mission-critical CI/CD oversight. \\n\\nThe aesthetic is a fusion of **Minimalism** and **Glassmorphism**, set against a deep, technical backdrop. It prioritizes clarity over decoration, using vibrant neon accents to signal state changes and code health. The interface should feel like a high-end command center—precise, dark-first, and highly responsive. All interactions utilize a 200ms transition curve to maintain a sense of fluid, mechanical speed.\\n\\n## Layout & Spacing\\nThis system employs a strict **12-column fluid grid** for desktop, collapsing to 4 columns on mobile. \\n- **Density:** The layout is high-density, utilizing a base-4 vertical rhythm. \\n- **Margins:** Main application containers use 24px (1.5rem) padding. \\n- **Grid:** Use a 16px gutter between columns. \\n- **Reflow:** On tablet viewports, sidebars should collapse into icons to preserve the horizontal space required for code diffs. Components should prioritize horizontal stacking for data-rich attributes.\\n\\n## Elevation & Depth\\nDepth is achieved through **Glassmorphism** rather than traditional drop shadows. \\n- **Backgrounds:** Use a subtle mesh gradient behind the main content area to create visual interest.\\n- **Surfaces:** Cards use the Deep Slate (#2A2A35) at 80% opacity with a 12px backdrop blur.\\n- **Borders:** Containers feature a 1px inner stroke (border-white/10) to define edges against the dark background.\\n- **Active Elevation:** When a card is hovered, increase its border-opacity and add a subtle glow using the Secondary Accent color (Electric Violet) at a very low spread.\\n\\n## Components\\n- **Buttons:** Primary buttons use the Neon Lime background with black text for maximum contrast. Secondary buttons are outlined with a 1px violet stroke.\\n- **Conflict Badges:** High-contrast, monochromatic backgrounds with bold IBM Plex Mono text (e.g., \\\"HIGH SEVERITY\\\" in Red/White).\\n- **PR Collision Chips:** Small, pill-shaped indicators that appear in list views to show branch drift.\\n- **Heatmap Cells:** Square nodes used for contribution graphs, using scales of Neon Lime (Success) and Electric Violet (CI Intensity).\\n- **Inputs:** Dark backgrounds with a subtle bottom border that glows Neon Lime on focus.\\n- **Lists:** High-density rows with 8px vertical padding, separated by 1px semi-transparent borders.\\n- **Radial Graphs:** Nodes for CI intelligence visualizations should use 2px Electric Violet strokes with a soft outer glow.\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#a3e635\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#131317\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#303034\",\"inverse_primary\":\"#446900\",\"inverse_surface\":\"#e4e1e7\",\"on_background\":\"#e4e1e7\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#213600\",\"on_primary_container\":\"#416400\",\"on_primary_fixed\":\"#121f00\",\"on_primary_fixed_variant\":\"#334f00\",\"on_secondary\":\"#3c0091\",\"on_secondary_container\":\"#c4abff\",\"on_secondary_fixed\":\"#23005c\",\"on_secondary_fixed_variant\":\"#5516be\",\"on_surface\":\"#e4e1e7\",\"on_surface_variant\":\"#c2cab0\",\"on_tertiary\":\"#68000a\",\"on_tertiary_container\":\"#b31420\",\"on_tertiary_fixed\":\"#410004\",\"on_tertiary_fixed_variant\":\"#930013\",\"outline\":\"#8c947c\",\"outline_variant\":\"#424936\",\"primary\":\"#ccff80\",\"primary_container\":\"#a3e635\",\"primary_fixed\":\"#b2f746\",\"primary_fixed_dim\":\"#98da27\",\"secondary\":\"#d0bcff\",\"secondary_container\":\"#571bc1\",\"secondary_fixed\":\"#e9ddff\",\"secondary_fixed_dim\":\"#d0bcff\",\"surface\":\"#131317\",\"surface_bright\":\"#39393d\",\"surface_container\":\"#1f1f23\",\"surface_container_high\":\"#2a292e\",\"surface_container_highest\":\"#353439\",\"surface_container_low\":\"#1b1b1f\",\"surface_container_lowest\":\"#0e0e12\",\"surface_dim\":\"#131317\",\"surface_tint\":\"#98da27\",\"surface_variant\":\"#353439\",\"tertiary\":\"#ffeae8\",\"tertiary_container\":\"#ffc4bf\",\"tertiary_fixed\":\"#ffdad7\",\"tertiary_fixed_dim\":\"#ffb3ad\"},\"designMd\":\"---\\nname: Forge Intelligence\\ncolors:\\n  surface: '#131317'\\n  surface-dim: '#131317'\\n  surface-bright: '#39393d'\\n  surface-container-lowest: '#0e0e12'\\n  surface-container-low: '#1b1b1f'\\n  surface-container: '#1f1f23'\\n  surface-container-high: '#2a292e'\\n  surface-container-highest: '#353439'\\n  on-surface: '#e4e1e7'\\n  on-surface-variant: '#c2cab0'\\n  inverse-surface: '#e4e1e7'\\n  inverse-on-surface: '#303034'\\n  outline: '#8c947c'\\n  outline-variant: '#424936'\\n  surface-tint: '#98da27'\\n  primary: '#ccff80'\\n  on-primary: '#213600'\\n  primary-container: '#a3e635'\\n  on-primary-container: '#416400'\\n  inverse-primary: '#446900'\\n  secondary: '#d0bcff'\\n  on-secondary: '#3c0091'\\n  secondary-container: '#571bc1'\\n  on-secondary-container: '#c4abff'\\n  tertiary: '#ffeae8'\\n  on-tertiary: '#68000a'\\n  tertiary-container: '#ffc4bf'\\n  on-tertiary-container: '#b31420'\\n  error: '#ffb4ab'\\n  on-error: '#690005'\\n  error-container: '#93000a'\\n  on-error-container: '#ffdad6'\\n  primary-fixed: '#b2f746'\\n  primary-fixed-dim: '#98da27'\\n  on-primary-fixed: '#121f00'\\n  on-primary-fixed-variant: '#334f00'\\n  secondary-fixed: '#e9ddff'\\n  secondary-fixed-dim: '#d0bcff'\\n  on-secondary-fixed: '#23005c'\\n  on-secondary-fixed-variant: '#5516be'\\n  tertiary-fixed: '#ffdad7'\\n  tertiary-fixed-dim: '#ffb3ad'\\n  on-tertiary-fixed: '#410004'\\n  on-tertiary-fixed-variant: '#930013'\\n  background: '#131317'\\n  on-background: '#e4e1e7'\\n  surface-variant: '#353439'\\ntypography:\\n  display-lg:\\n    fontFamily: DM Sans\\n    fontSize: 48px\\n    fontWeight: '700'\\n    lineHeight: 56px\\n    letterSpacing: -0.02em\\n  headline-md:\\n    fontFamily: DM Sans\\n    fontSize: 32px\\n    fontWeight: '600'\\n    lineHeight: 40px\\n    letterSpacing: -0.01em\\n  headline-md-mobile:\\n    fontFamily: DM Sans\\n    fontSize: 24px\\n    fontWeight: '600'\\n    lineHeight: 32px\\n  title-sm:\\n    fontFamily: DM Sans\\n    fontSize: 18px\\n    fontWeight: '600'\\n    lineHeight: 24px\\n  body-md:\\n    fontFamily: DM Sans\\n    fontSize: 16px\\n    fontWeight: '400'\\n    lineHeight: 24px\\n  code-sm:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 14px\\n    fontWeight: '400'\\n    lineHeight: 20px\\n  label-caps:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 12px\\n    fontWeight: '600'\\n    lineHeight: 16px\\n    letterSpacing: 0.05em\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  container-padding: 1.5rem\\n  gutter: 1rem\\n  stack-sm: 0.5rem\\n  stack-md: 1rem\\n  stack-lg: 2rem\\n---\\n\\n## Brand & Style\\nThe design system is engineered for \\\"hacker-premium\\\" high-density environments. It targets a sophisticated audience of Turkish developers and DevOps engineers who require rapid information processing and mission-critical CI/CD oversight. \\n\\nThe aesthetic is a fusion of **Minimalism** and **Glassmorphism**, set against a deep, technical backdrop. It prioritizes clarity over decoration, using vibrant neon accents to signal state changes and code health. The interface should feel like a high-end command center—precise, dark-first, and highly responsive. All interactions utilize a 200ms transition curve to maintain a sense of fluid, mechanical speed.\\n\\n## Colors\\nThe palette is rooted in a \\\"Graphite\\\" base (#16161A) to reduce eye strain during extended coding sessions. \\n- **Primary (Neon Lime):** Reserved for high-priority actions (Commit, Merge, Deploy) and success states. It represents the \\\"green light\\\" of passing tests.\\n- **Secondary (Electric Violet):** Dedicated to the CI/CD pipeline, automation logic, and complex data visualization nodes.\\n- **Tertiary (Alert Red):** Used strictly for merge conflicts, failed builds, and destructive actions.\\n- **Surface (Deep Slate):** Applied to cards and containers with semi-transparent properties for depth.\\n\\n## Typography\\nTypography reflects the duality of the platform: human-readable strategy and machine-readable execution.\\n- **DM Sans** is the primary driver for navigation, headers, and UI labels, providing a modern, approachable face to the product.\\n- **IBM Plex Mono** is the technical workhorse. It is used for all code snippets, git hashes, branch names, and terminal outputs. \\n\\nIn the Turkish locale, ensure the specific character cases (such as \\\"İ/i\\\" and \\\"I/ı\\\") are handled with correct OpenType features. Titles utilize tighter tracking for a more compact, authoritative feel.\\n\\n## Layout & Spacing\\nThis system employs a strict **12-column fluid grid** for desktop, collapsing to 4 columns on mobile. \\n- **Density:** The layout is high-density, utilizing a base-4 vertical rhythm. \\n- **Margins:** Main application containers use 24px (1.5rem) padding. \\n- **Grid:** Use a 16px gutter between columns. \\n- **Reflow:** On tablet viewports, sidebars should collapse into icons to preserve the horizontal space required for code diffs. Components should prioritize horizontal stacking for data-rich attributes.\\n\\n## Elevation & Depth\\nDepth is achieved through **Glassmorphism** rather than traditional drop shadows. \\n- **Backgrounds:** Use a subtle mesh gradient behind the main content area to create visual interest.\\n- **Surfaces:** Cards use the Deep Slate (#2A2A35) at 80% opacity with a 12px backdrop blur.\\n- **Borders:** Containers feature a 1px inner stroke (border-white/10) to define edges against the dark background.\\n- **Active Elevation:** When a card is hovered, increase its border-opacity and add a subtle glow using the Secondary Accent color (Electric Violet) at a very low spread.\\n\\n## Shapes\\nThe design system uses a **Rounded** (0.5rem base) language for standard elements, scaling to **rounded-xl** (0.75rem to 1rem) for larger surface cards and input fields. This softens the \\\"hacker\\\" aesthetic, making it feel premium and contemporary. Interactive elements like \\\"PR Collision Chips\\\" use a fully pill-shaped (rounded-full) geometry to distinguish them from structural layout blocks.\\n\\n## Components\\n- **Buttons:** Primary buttons use the Neon Lime background with black text for maximum contrast. Secondary buttons are outlined with a 1px violet stroke.\\n- **Conflict Badges:** High-contrast, monochromatic backgrounds with bold IBM Plex Mono text (e.g., \\\"HIGH SEVERITY\\\" in Red/White).\\n- **PR Collision Chips:** Small, pill-shaped indicators that appear in list views to show branch drift.\\n- **Heatmap Cells:** Square nodes used for contribution graphs, using scales of Neon Lime (Success) and Electric Violet (CI Intensity).\\n- **Inputs:** Dark backgrounds with a subtle bottom border that glows Neon Lime on focus.\\n- **Lists:** High-density rows with 8px vertical padding, separated by 1px semi-transparent borders.\\n- **Radial Graphs:** Nodes for CI intelligence visualizations should use 2px Electric Violet strokes with a soft outer glow.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#a3e635\",\"overrideSecondaryColor\":\"#8b5cf6\",\"overrideTertiaryColor\":\"#ef4444\",\"overrideNeutralColor\":\"#16161a\",\"spacingScale\":2,\"typography\":{\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"code-sm\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"display-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"48px\",\"fontWeight\":\"700\",\"lineHeight\":\"56px\",\"letterSpacing\":\"-0.02em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"600\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-md-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"32px\"},\"label-caps\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"12px\",\"fontWeight\":\"600\",\"lineHeight\":\"16px\",\"letterSpacing\":\"0.05em\"},\"title-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"600\",\"lineHeight\":\"24px\"}},\"spacing\":{\"container-padding\":\"1.5rem\",\"gutter\":\"1rem\",\"stack-lg\":\"2rem\",\"stack-md\":\"1rem\",\"stack-sm\":\"0.5rem\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"}},\"version\":\"1\"}}],\"theme\":{}}},{\"text\":\"I've designed the RepoForge design system and three core screens, establishing a premium, high-density aesthetic tailored for enterprise DevOps and engineering teams.\\n\\n### Design Highlights:\\n- **Visual Identity**: A \\\"Graphite\\\" (#16161A) dark-first foundation with \\\"Neon Lime\\\" (#A3E635) for primary operational actions and \\\"Electric Violet\\\" (#8B5CF6) for CI/CD intelligence and data visualization.\\n- **High-Density Layout**: Every screen utilizes a 12-column grid with precise `p-6` padding and `rounded-xl` corners, balancing information density with clean, glassmorphic surfaces.\\n- **Functional Mutations**:\\n    - **Workspace**: Features the Merge Conflict Inbox and a Commit Inspector drawer for deep code analysis.\\n    - **Metrics Dashboard**: Implements the Dependency Blast Radius heatmap and Change Impact charts using the specialized color scale.\\n    - **Team & Settings**: A structured matrix for enterprise user management and API security.\\n\\n### Artifacts Produced:\\n1. **Design System**: [Design_System] (Forge Intelligence)\\n2. **Main Workspace**: RepoForge Workspace\\n3. **Metrics Dashboard**: Intelligence Metrics Dashboard\\n4. **Settings Panel**: Team & Enterprise Settings\\n\\nHow would you like to refine these views? We could dive deeper into the CI failure radar visualization or explore the mobile experience for on-call engineers.\"},{\"suggestion\":\"Add a detailed CI failure radar to the dashboard\"},{\"suggestion\":\"Show the mobile view for the conflict inbox\"},{\"suggestion\":\"Refine the commit inspector drawer layout\"}]}",
+          "type": "text"
+        }
+      ],
+      "structuredContent": {
+        "outputComponents": [
+          {
+            "designSystem": {
+              "designSystem": {
+                "displayName": "Forge Intelligence",
+                "styleGuidelines": "## Brand & Style\nThe design system is engineered for \"hacker-premium\" high-density environments. It targets a sophisticated audience of Turkish developers and DevOps engineers who require rapid information processing and mission-critical CI/CD oversight. \n\nThe aesthetic is a fusion of **Minimalism** and **Glassmorphism**, set against a deep, technical backdrop. It prioritizes clarity over decoration, using vibrant neon accents to signal state changes and code health. The interface should feel like a high-end command center—precise, dark-first, and highly responsive. All interactions utilize a 200ms transition curve to maintain a sense of fluid, mechanical speed.\n\n## Layout & Spacing\nThis system employs a strict **12-column fluid grid** for desktop, collapsing to 4 columns on mobile. \n- **Density:** The layout is high-density, utilizing a base-4 vertical rhythm. \n- **Margins:** Main application containers use 24px (1.5rem) padding. \n- **Grid:** Use a 16px gutter between columns. \n- **Reflow:** On tablet viewports, sidebars should collapse into icons to preserve the horizontal space required for code diffs. Components should prioritize horizontal stacking for data-rich attributes.\n\n## Elevation & Depth\nDepth is achieved through **Glassmorphism** rather than traditional drop shadows. \n- **Backgrounds:** Use a subtle mesh gradient behind the main content area to create visual interest.\n- **Surfaces:** Cards use the Deep Slate (#2A2A35) at 80% opacity with a 12px backdrop blur.\n- **Borders:** Containers feature a 1px inner stroke (border-white/10) to define edges against the dark background.\n- **Active Elevation:** When a card is hovered, increase its border-opacity and add a subtle glow using the Secondary Accent color (Electric Violet) at a very low spread.\n\n## Components\n- **Buttons:** Primary buttons use the Neon Lime background with black text for maximum contrast. Secondary buttons are outlined with a 1px violet stroke.\n- **Conflict Badges:** High-contrast, monochromatic backgrounds with bold IBM Plex Mono text (e.g., \"HIGH SEVERITY\" in Red/White).\n- **PR Collision Chips:** Small, pill-shaped indicators that appear in list views to show branch drift.\n- **Heatmap Cells:** Square nodes used for contribution graphs, using scales of Neon Lime (Success) and Electric Violet (CI Intensity).\n- **Inputs:** Dark backgrounds with a subtle bottom border that glows Neon Lime on focus.\n- **Lists:** High-density rows with 8px vertical padding, separated by 1px semi-transparent borders.\n- **Radial Graphs:** Nodes for CI intelligence visualizations should use 2px Electric Violet strokes with a soft outer glow.",
+                "theme": {
+                  "bodyFont": "DM_SANS",
+                  "bodyFontFamily": "Dm Sans",
+                  "colorMode": "DARK",
+                  "colorVariant": "FIDELITY",
+                  "customColor": "#a3e635",
+                  "designMd": "---\nname: Forge Intelligence\ncolors:\n  surface: '#131317'\n  surface-dim: '#131317'\n  surface-bright: '#39393d'\n  surface-container-lowest: '#0e0e12'\n  surface-container-low: '#1b1b1f'\n  surface-container: '#1f1f23'\n  surface-container-high: '#2a292e'\n  surface-container-highest: '#353439'\n  on-surface: '#e4e1e7'\n  on-surface-variant: '#c2cab0'\n  inverse-surface: '#e4e1e7'\n  inverse-on-surface: '#303034'\n  outline: '#8c947c'\n  outline-variant: '#424936'\n  surface-tint: '#98da27'\n  primary: '#ccff80'\n  on-primary: '#213600'\n  primary-container: '#a3e635'\n  on-primary-container: '#416400'\n  inverse-primary: '#446900'\n  secondary: '#d0bcff'\n  on-secondary: '#3c0091'\n  secondary-container: '#571bc1'\n  on-secondary-container: '#c4abff'\n  tertiary: '#ffeae8'\n  on-tertiary: '#68000a'\n  tertiary-container: '#ffc4bf'\n  on-tertiary-container: '#b31420'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#b2f746'\n  primary-fixed-dim: '#98da27'\n  on-primary-fixed: '#121f00'\n  on-primary-fixed-variant: '#334f00'\n  secondary-fixed: '#e9ddff'\n  secondary-fixed-dim: '#d0bcff'\n  on-secondary-fixed: '#23005c'\n  on-secondary-fixed-variant: '#5516be'\n  tertiary-fixed: '#ffdad7'\n  tertiary-fixed-dim: '#ffb3ad'\n  on-tertiary-fixed: '#410004'\n  on-tertiary-fixed-variant: '#930013'\n  background: '#131317'\n  on-background: '#e4e1e7'\n  surface-variant: '#353439'\ntypography:\n  display-lg:\n    fontFamily: DM Sans\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: 56px\n    letterSpacing: -0.02em\n  headline-md:\n    fontFamily: DM Sans\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-md-mobile:\n    fontFamily: DM Sans\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n  title-sm:\n    fontFamily: DM Sans\n    fontSize: 18px\n    fontWeight: '600'\n    lineHeight: 24px\n  body-md:\n    fontFamily: DM Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  code-sm:\n    fontFamily: IBM Plex Mono\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  label-caps:\n    fontFamily: IBM Plex Mono\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: 16px\n    letterSpacing: 0.05em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  container-padding: 1.5rem\n  gutter: 1rem\n  stack-sm: 0.5rem\n  stack-md: 1rem\n  stack-lg: 2rem\n---\n\n## Brand & Style\nThe design system is engineered for \"hacker-premium\" high-density environments. It targets a sophisticated audience of Turkish developers and DevOps engineers who require rapid information processing and mission-critical CI/CD oversight. \n\nThe aesthetic is a fusion of **Minimalism** and **Glassmorphism**, set against a deep, technical backdrop. It prioritizes clarity over decoration, using vibrant neon accents to signal state changes and code health. The interface should feel like a high-end command center—precise, dark-first, and highly responsive. All interactions utilize a 200ms transition curve to maintain a sense of fluid, mechanical speed.\n\n## Colors\nThe palette is rooted in a \"Graphite\" base (#16161A) to reduce eye strain during extended coding sessions. \n- **Primary (Neon Lime):** Reserved for high-priority actions (Commit, Merge, Deploy) and success states. It represents the \"green light\" of passing tests.\n- **Secondary (Electric Violet):** Dedicated to the CI/CD pipeline, automation logic, and complex data visualization nodes.\n- **Tertiary (Alert Red):** Used strictly for merge conflicts, failed builds, and destructive actions.\n- **Surface (Deep Slate):** Applied to cards and containers with semi-transparent properties for depth.\n\n## Typography\nTypography reflects the duality of the platform: human-readable strategy and machine-readable execution.\n- **DM Sans** is the primary driver for navigation, headers, and UI labels, providing a modern, approachable face to the product.\n- **IBM Plex Mono** is the technical workhorse. It is used for all code snippets, git hashes, branch names, and terminal outputs. \n\nIn the Turkish locale, ensure the specific character cases (such as \"İ/i\" and \"I/ı\") are handled with correct OpenType features. Titles utilize tighter tracking for a more compact, authoritative feel.\n\n## Layout & Spacing\nThis system employs a strict **12-column fluid grid** for desktop, collapsing to 4 columns on mobile. \n- **Density:** The layout is high-density, utilizing a base-4 vertical rhythm. \n- **Margins:** Main application containers use 24px (1.5rem) padding. \n- **Grid:** Use a 16px gutter between columns. \n- **Reflow:** On tablet viewports, sidebars should collapse into icons to preserve the horizontal space required for code diffs. Components should prioritize horizontal stacking for data-rich attributes.\n\n## Elevation & Depth\nDepth is achieved through **Glassmorphism** rather than traditional drop shadows. \n- **Backgrounds:** Use a subtle mesh gradient behind the main content area to create visual interest.\n- **Surfaces:** Cards use the Deep Slate (#2A2A35) at 80% opacity with a 12px backdrop blur.\n- **Borders:** Containers feature a 1px inner stroke (border-white/10) to define edges against the dark background.\n- **Active Elevation:** When a card is hovered, increase its border-opacity and add a subtle glow using the Secondary Accent color (Electric Violet) at a very low spread.\n\n## Shapes\nThe design system uses a **Rounded** (0.5rem base) language for standard elements, scaling to **rounded-xl** (0.75rem to 1rem) for larger surface cards and input fields. This softens the \"hacker\" aesthetic, making it feel premium and contemporary. Interactive elements like \"PR Collision Chips\" use a fully pill-shaped (rounded-full) geometry to distinguish them from structural layout blocks.\n\n## Components\n- **Buttons:** Primary buttons use the Neon Lime background with black text for maximum contrast. Secondary buttons are outlined with a 1px violet stroke.\n- **Conflict Badges:** High-contrast, monochromatic backgrounds with bold IBM Plex Mono text (e.g., \"HIGH SEVERITY\" in Red/White).\n- **PR Collision Chips:** Small, pill-shaped indicators that appear in list views to show branch drift.\n- **Heatmap Cells:** Square nodes used for contribution graphs, using scales of Neon Lime (Success) and Electric Violet (CI Intensity).\n- **Inputs:** Dark backgrounds with a subtle bottom border that glows Neon Lime on focus.\n- **Lists:** High-density rows with 8px vertical padding, separated by 1px semi-transparent borders.\n- **Radial Graphs:** Nodes for CI intelligence visualizations should use 2px Electric Violet strokes with a soft outer glow.",
+                  "font": "DM_SANS",
+                  "headlineFont": "DM_SANS",
+                  "headlineFontFamily": "Dm Sans",
+                  "labelFontFamily": "ibmPlexMono",
+                  "namedColors": {
+                    "background": "#131317",
+                    "error": "#ffb4ab",
+                    "error_container": "#93000a",
+                    "inverse_on_surface": "#303034",
+                    "inverse_primary": "#446900",
+                    "inverse_surface": "#e4e1e7",
+                    "on_background": "#e4e1e7",
+                    "on_error": "#690005",
+                    "on_error_container": "#ffdad6",
+                    "on_primary": "#213600",
+                    "on_primary_container": "#416400",
+                    "on_primary_fixed": "#121f00",
+                    "on_primary_fixed_variant": "#334f00",
+                    "on_secondary": "#3c0091",
+                    "on_secondary_container": "#c4abff",
+                    "on_secondary_fixed": "#23005c",
+                    "on_secondary_fixed_variant": "#5516be",
+                    "on_surface": "#e4e1e7",
+                    "on_surface_variant": "#c2cab0",
+                    "on_tertiary": "#68000a",
+                    "on_tertiary_container": "#b31420",
+                    "on_tertiary_fixed": "#410004",
+                    "on_tertiary_fixed_variant": "#930013",
+                    "outline": "#8c947c",
+                    "outline_variant": "#424936",
+                    "primary": "#ccff80",
+                    "primary_container": "#a3e635",
+                    "primary_fixed": "#b2f746",
+                    "primary_fixed_dim": "#98da27",
+                    "secondary": "#d0bcff",
+                    "secondary_container": "#571bc1",
+                    "secondary_fixed": "#e9ddff",
+                    "secondary_fixed_dim": "#d0bcff",
+                    "surface": "#131317",
+                    "surface_bright": "#39393d",
+                    "surface_container": "#1f1f23",
+                    "surface_container_high": "#2a292e",
+                    "surface_container_highest": "#353439",
+                    "surface_container_low": "#1b1b1f",
+                    "surface_container_lowest": "#0e0e12",
+                    "surface_dim": "#131317",
+                    "surface_tint": "#98da27",
+                    "surface_variant": "#353439",
+                    "tertiary": "#ffeae8",
+                    "tertiary_container": "#ffc4bf",
+                    "tertiary_fixed": "#ffdad7",
+                    "tertiary_fixed_dim": "#ffb3ad"
+                  },
+                  "overrideNeutralColor": "#16161a",
+                  "overridePrimaryColor": "#a3e635",
+                  "overrideSecondaryColor": "#8b5cf6",
+                  "overrideTertiaryColor": "#ef4444",
+                  "roundness": "ROUND_EIGHT",
+                  "spacing": {
+                    "container-padding": "1.5rem",
+                    "gutter": "1rem",
+                    "stack-lg": "2rem",
+                    "stack-md": "1rem",
+                    "stack-sm": "0.5rem"
+                  },
+                  "spacingScale": 2,
+                  "typography": {
+                    "body-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "16px",
+                      "fontWeight": "400",
+                      "lineHeight": "24px"
+                    },
+                    "code-sm": {
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": "14px",
+                      "fontWeight": "400",
+                      "lineHeight": "20px"
+                    },
+                    "display-lg": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "48px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.02em",
+                      "lineHeight": "56px"
+                    },
+                    "headline-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "32px",
+                      "fontWeight": "600",
+                      "letterSpacing": "-0.01em",
+                      "lineHeight": "40px"
+                    },
+                    "headline-md-mobile": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "24px",
+                      "fontWeight": "600",
+                      "lineHeight": "32px"
+                    },
+                    "label-caps": {
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": "12px",
+                      "fontWeight": "600",
+                      "letterSpacing": "0.05em",
+                      "lineHeight": "16px"
+                    },
+                    "title-sm": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "18px",
+                      "fontWeight": "600",
+                      "lineHeight": "24px"
+                    }
+                  }
+                }
+              },
+              "name": "assets/a025bc3b96894b9d9b6fe44c1de165fb",
+              "version": "1"
+            }
+          },
+          {
+            "design": {
+              "screens": [
+                {
+                  "designSystem": {
+                    "designSystem": {
+                      "displayName": "Forge Intelligence",
+                      "styleGuidelines": "## Brand & Style\nThe design system is engineered for \"hacker-premium\" high-density environments. It targets a sophisticated audience of Turkish developers and DevOps engineers who require rapid information processing and mission-critical CI/CD oversight. \n\nThe aesthetic is a fusion of **Minimalism** and **Glassmorphism**, set against a deep, technical backdrop. It prioritizes clarity over decoration, using vibrant neon accents to signal state changes and code health. The interface should feel like a high-end command center—precise, dark-first, and highly responsive. All interactions utilize a 200ms transition curve to maintain a sense of fluid, mechanical speed.\n\n## Layout & Spacing\nThis system employs a strict **12-column fluid grid** for desktop, collapsing to 4 columns on mobile. \n- **Density:** The layout is high-density, utilizing a base-4 vertical rhythm. \n- **Margins:** Main application containers use 24px (1.5rem) padding. \n- **Grid:** Use a 16px gutter between columns. \n- **Reflow:** On tablet viewports, sidebars should collapse into icons to preserve the horizontal space required for code diffs. Components should prioritize horizontal stacking for data-rich attributes.\n\n## Elevation & Depth\nDepth is achieved through **Glassmorphism** rather than traditional drop shadows. \n- **Backgrounds:** Use a subtle mesh gradient behind the main content area to create visual interest.\n- **Surfaces:** Cards use the Deep Slate (#2A2A35) at 80% opacity with a 12px backdrop blur.\n- **Borders:** Containers feature a 1px inner stroke (border-white/10) to define edges against the dark background.\n- **Active Elevation:** When a card is hovered, increase its border-opacity and add a subtle glow using the Secondary Accent color (Electric Violet) at a very low spread.\n\n## Components\n- **Buttons:** Primary buttons use the Neon Lime background with black text for maximum contrast. Secondary buttons are outlined with a 1px violet stroke.\n- **Conflict Badges:** High-contrast, monochromatic backgrounds with bold IBM Plex Mono text (e.g., \"HIGH SEVERITY\" in Red/White).\n- **PR Collision Chips:** Small, pill-shaped indicators that appear in list views to show branch drift.\n- **Heatmap Cells:** Square nodes used for contribution graphs, using scales of Neon Lime (Success) and Electric Violet (CI Intensity).\n- **Inputs:** Dark backgrounds with a subtle bottom border that glows Neon Lime on focus.\n- **Lists:** High-density rows with 8px vertical padding, separated by 1px semi-transparent borders.\n- **Radial Graphs:** Nodes for CI intelligence visualizations should use 2px Electric Violet strokes with a soft outer glow.",
+                      "theme": {
+                        "bodyFont": "DM_SANS",
+                        "bodyFontFamily": "Dm Sans",
+                        "colorMode": "DARK",
+                        "colorVariant": "FIDELITY",
+                        "customColor": "#a3e635",
+                        "designMd": "---\nname: Forge Intelligence\ncolors:\n  surface: '#131317'\n  surface-dim: '#131317'\n  surface-bright: '#39393d'\n  surface-container-lowest: '#0e0e12'\n  surface-container-low: '#1b1b1f'\n  surface-container: '#1f1f23'\n  surface-container-high: '#2a292e'\n  surface-container-highest: '#353439'\n  on-surface: '#e4e1e7'\n  on-surface-variant: '#c2cab0'\n  inverse-surface: '#e4e1e7'\n  inverse-on-surface: '#303034'\n  outline: '#8c947c'\n  outline-variant: '#424936'\n  surface-tint: '#98da27'\n  primary: '#ccff80'\n  on-primary: '#213600'\n  primary-container: '#a3e635'\n  on-primary-container: '#416400'\n  inverse-primary: '#446900'\n  secondary: '#d0bcff'\n  on-secondary: '#3c0091'\n  secondary-container: '#571bc1'\n  on-secondary-container: '#c4abff'\n  tertiary: '#ffeae8'\n  on-tertiary: '#68000a'\n  tertiary-container: '#ffc4bf'\n  on-tertiary-container: '#b31420'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#b2f746'\n  primary-fixed-dim: '#98da27'\n  on-primary-fixed: '#121f00'\n  on-primary-fixed-variant: '#334f00'\n  secondary-fixed: '#e9ddff'\n  secondary-fixed-dim: '#d0bcff'\n  on-secondary-fixed: '#23005c'\n  on-secondary-fixed-variant: '#5516be'\n  tertiary-fixed: '#ffdad7'\n  tertiary-fixed-dim: '#ffb3ad'\n  on-tertiary-fixed: '#410004'\n  on-tertiary-fixed-variant: '#930013'\n  background: '#131317'\n  on-background: '#e4e1e7'\n  surface-variant: '#353439'\ntypography:\n  display-lg:\n    fontFamily: DM Sans\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: 56px\n    letterSpacing: -0.02em\n  headline-md:\n    fontFamily: DM Sans\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-md-mobile:\n    fontFamily: DM Sans\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n  title-sm:\n    fontFamily: DM Sans\n    fontSize: 18px\n    fontWeight: '600'\n    lineHeight: 24px\n  body-md:\n    fontFamily: DM Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  code-sm:\n    fontFamily: IBM Plex Mono\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  label-caps:\n    fontFamily: IBM Plex Mono\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: 16px\n    letterSpacing: 0.05em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  container-padding: 1.5rem\n  gutter: 1rem\n  stack-sm: 0.5rem\n  stack-md: 1rem\n  stack-lg: 2rem\n---\n\n## Brand & Style\nThe design system is engineered for \"hacker-premium\" high-density environments. It targets a sophisticated audience of Turkish developers and DevOps engineers who require rapid information processing and mission-critical CI/CD oversight. \n\nThe aesthetic is a fusion of **Minimalism** and **Glassmorphism**, set against a deep, technical backdrop. It prioritizes clarity over decoration, using vibrant neon accents to signal state changes and code health. The interface should feel like a high-end command center—precise, dark-first, and highly responsive. All interactions utilize a 200ms transition curve to maintain a sense of fluid, mechanical speed.\n\n## Colors\nThe palette is rooted in a \"Graphite\" base (#16161A) to reduce eye strain during extended coding sessions. \n- **Primary (Neon Lime):** Reserved for high-priority actions (Commit, Merge, Deploy) and success states. It represents the \"green light\" of passing tests.\n- **Secondary (Electric Violet):** Dedicated to the CI/CD pipeline, automation logic, and complex data visualization nodes.\n- **Tertiary (Alert Red):** Used strictly for merge conflicts, failed builds, and destructive actions.\n- **Surface (Deep Slate):** Applied to cards and containers with semi-transparent properties for depth.\n\n## Typography\nTypography reflects the duality of the platform: human-readable strategy and machine-readable execution.\n- **DM Sans** is the primary driver for navigation, headers, and UI labels, providing a modern, approachable face to the product.\n- **IBM Plex Mono** is the technical workhorse. It is used for all code snippets, git hashes, branch names, and terminal outputs. \n\nIn the Turkish locale, ensure the specific character cases (such as \"İ/i\" and \"I/ı\") are handled with correct OpenType features. Titles utilize tighter tracking for a more compact, authoritative feel.\n\n## Layout & Spacing\nThis system employs a strict **12-column fluid grid** for desktop, collapsing to 4 columns on mobile. \n- **Density:** The layout is high-density, utilizing a base-4 vertical rhythm. \n- **Margins:** Main application containers use 24px (1.5rem) padding. \n- **Grid:** Use a 16px gutter between columns. \n- **Reflow:** On tablet viewports, sidebars should collapse into icons to preserve the horizontal space required for code diffs. Components should prioritize horizontal stacking for data-rich attributes.\n\n## Elevation & Depth\nDepth is achieved through **Glassmorphism** rather than traditional drop shadows. \n- **Backgrounds:** Use a subtle mesh gradient behind the main content area to create visual interest.\n- **Surfaces:** Cards use the Deep Slate (#2A2A35) at 80% opacity with a 12px backdrop blur.\n- **Borders:** Containers feature a 1px inner stroke (border-white/10) to define edges against the dark background.\n- **Active Elevation:** When a card is hovered, increase its border-opacity and add a subtle glow using the Secondary Accent color (Electric Violet) at a very low spread.\n\n## Shapes\nThe design system uses a **Rounded** (0.5rem base) language for standard elements, scaling to **rounded-xl** (0.75rem to 1rem) for larger surface cards and input fields. This softens the \"hacker\" aesthetic, making it feel premium and contemporary. Interactive elements like \"PR Collision Chips\" use a fully pill-shaped (rounded-full) geometry to distinguish them from structural layout blocks.\n\n## Components\n- **Buttons:** Primary buttons use the Neon Lime background with black text for maximum contrast. Secondary buttons are outlined with a 1px violet stroke.\n- **Conflict Badges:** High-contrast, monochromatic backgrounds with bold IBM Plex Mono text (e.g., \"HIGH SEVERITY\" in Red/White).\n- **PR Collision Chips:** Small, pill-shaped indicators that appear in list views to show branch drift.\n- **Heatmap Cells:** Square nodes used for contribution graphs, using scales of Neon Lime (Success) and Electric Violet (CI Intensity).\n- **Inputs:** Dark backgrounds with a subtle bottom border that glows Neon Lime on focus.\n- **Lists:** High-density rows with 8px vertical padding, separated by 1px semi-transparent borders.\n- **Radial Graphs:** Nodes for CI intelligence visualizations should use 2px Electric Violet strokes with a soft outer glow.",
+                        "font": "DM_SANS",
+                        "headlineFont": "DM_SANS",
+                        "headlineFontFamily": "Dm Sans",
+                        "labelFontFamily": "ibmPlexMono",
+                        "namedColors": {
+                          "background": "#131317",
+                          "error": "#ffb4ab",
+                          "error_container": "#93000a",
+                          "inverse_on_surface": "#303034",
+                          "inverse_primary": "#446900",
+                          "inverse_surface": "#e4e1e7",
+                          "on_background": "#e4e1e7",
+                          "on_error": "#690005",
+                          "on_error_container": "#ffdad6",
+                          "on_primary": "#213600",
+                          "on_primary_container": "#416400",
+                          "on_primary_fixed": "#121f00",
+                          "on_primary_fixed_variant": "#334f00",
+                          "on_secondary": "#3c0091",
+                          "on_secondary_container": "#c4abff",
+                          "on_secondary_fixed": "#23005c",
+                          "on_secondary_fixed_variant": "#5516be",
+                          "on_surface": "#e4e1e7",
+                          "on_surface_variant": "#c2cab0",
+                          "on_tertiary": "#68000a",
+                          "on_tertiary_container": "#b31420",
+                          "on_tertiary_fixed": "#410004",
+                          "on_tertiary_fixed_variant": "#930013",
+                          "outline": "#8c947c",
+                          "outline_variant": "#424936",
+                          "primary": "#ccff80",
+                          "primary_container": "#a3e635",
+                          "primary_fixed": "#b2f746",
+                          "primary_fixed_dim": "#98da27",
+                          "secondary": "#d0bcff",
+                          "secondary_container": "#571bc1",
+                          "secondary_fixed": "#e9ddff",
+                          "secondary_fixed_dim": "#d0bcff",
+                          "surface": "#131317",
+                          "surface_bright": "#39393d",
+                          "surface_container": "#1f1f23",
+                          "surface_container_high": "#2a292e",
+                          "surface_container_highest": "#353439",
+                          "surface_container_low": "#1b1b1f",
+                          "surface_container_lowest": "#0e0e12",
+                          "surface_dim": "#131317",
+                          "surface_tint": "#98da27",
+                          "surface_variant": "#353439",
+                          "tertiary": "#ffeae8",
+                          "tertiary_container": "#ffc4bf",
+                          "tertiary_fixed": "#ffdad7",
+                          "tertiary_fixed_dim": "#ffb3ad"
+                        },
+                        "overrideNeutralColor": "#16161a",
+                        "overridePrimaryColor": "#a3e635",
+                        "overrideSecondaryColor": "#8b5cf6",
+                        "overrideTertiaryColor": "#ef4444",
+                        "roundness": "ROUND_EIGHT",
+                        "spacing": {
+                          "container-padding": "1.5rem",
+                          "gutter": "1rem",
+                          "stack-lg": "2rem",
+                          "stack-md": "1rem",
+                          "stack-sm": "0.5rem"
+                        },
+                        "spacingScale": 2,
+                        "typography": {
+                          "body-md": {
+                            "fontFamily": "DM Sans",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px"
+                          },
+                          "code-sm": {
+                            "fontFamily": "IBM Plex Mono",
+                            "fontSize": "14px",
+                            "fontWeight": "400",
+                            "lineHeight": "20px"
+                          },
+                          "display-lg": {
+                            "fontFamily": "DM Sans",
+                            "fontSize": "48px",
+                            "fontWeight": "700",
+                            "letterSpacing": "-0.02em",
+                            "lineHeight": "56px"
+                          },
+                          "headline-md": {
+                            "fontFamily": "DM Sans",
+                            "fontSize": "32px",
+                            "fontWeight": "600",
+                            "letterSpacing": "-0.01em",
+                            "lineHeight": "40px"
+                          },
+                          "headline-md-mobile": {
+                            "fontFamily": "DM Sans",
+                            "fontSize": "24px",
+                            "fontWeight": "600",
+                            "lineHeight": "32px"
+                          },
+                          "label-caps": {
+                            "fontFamily": "IBM Plex Mono",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "letterSpacing": "0.05em",
+                            "lineHeight": "16px"
+                          },
+                          "title-sm": {
+                            "fontFamily": "DM Sans",
+                            "fontSize": "18px",
+                            "fontWeight": "600",
+                            "lineHeight": "24px"
+                          }
+                        }
+                      }
+                    },
+                    "name": "assets/a025bc3b96894b9d9b6fe44c1de165fb",
+                    "version": "1"
+                  },
+                  "deviceType": "DESKTOP",
+                  "generatedBy": "figaro_agent",
+                  "height": "2378",
+                  "htmlCode": {
+                    "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzRkNmY1YzA1NWRkYTQ5NDU5NjA5NTEyYTNmOGMzYjVjEgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhMxMDE0Mjk2NjAwMzcxNDg1MTc1&filename=&opi=96797242",
+                    "mimeType": "text/html",
+                    "name": "projects/1014296600371485175/files/9e888711069f4c3295bd5dc56d406a91"
+                  },
+                  "id": "1106c33bf3964d1da0b8b8588f576c78",
+                  "name": "projects/1014296600371485175/screens/1106c33bf3964d1da0b8b8588f576c78",
+                  "prompt": "PAGE 2 — METRICS DASHBOARD:\n- Layout: 12-column grid.\n- Dependency Blast Radius Heatmap: A grid-cols-12 layout showing repository cells. Use a color scale from Neon Lime #A3E635 to Electric Violet #8B5CF6 based on impact scores.\n- Change Impact Score: Large data visualizations/charts showing blast radius trends.\n- CI Failure Cascade Radar: A radial graph visualization showing affected pipeline chains.\n- Monetization Badges: Starter/Pro/Enterprise indicators for different metrics tiers.\n- Typography: IBM Plex Mono for all data points and grid values. p-6 padding on all containers.",
+                  "screenMetadata": {
+                    "agentType": "PRO_AGENT",
+                    "status": "COMPLETE"
+                  },
+                  "screenType": "DESIGN",
+                  "screenshot": {
+                    "downloadUrl": "https://lh3.googleusercontent.com/aida/AP1WRLuVDesPGeomLknII78dXRd78CLQ61iIqH4eKrelZAw2TspFzvFrsPrOWyrVHjG6NBRlYRN_OoH-XQL5afyXpFEaeSQRtBQflfk9uwUlPDpDzucTRsT99aPHg-vnvU8G4ggU8YoKomaBvKPndzWTv2QiViFEjff30_VvdMAhWthTtdR-ZSxvSHZYBAECXhXptfBhrhZEptxpqNThMmAhjAlmdLdBhm_73n-gtdAQF3Qzp951p7RLHoJTI0g",
+                    "name": "projects/1014296600371485175/files/f87b6196a4fa4acab650567768cc77e7"
+                  },
+                  "theme": {
+                    "bodyFont": "DM_SANS",
+                    "bodyFontFamily": "Dm Sans",
+                    "colorMode": "DARK",
+                    "colorVariant": "FIDELITY",
+                    "customColor": "#a3e635",
+                    "font": "DM_SANS",
+                    "headlineFont": "DM_SANS",
+                    "headlineFontFamily": "Dm Sans",
+                    "labelFontFamily": "ibmPlexMono",
+                    "namedColors": {
+                      "background": "#131317",
+                      "error": "#ffb4ab",
+                      "error_container": "#93000a",
+                      "inverse_on_surface": "#303034",
+                      "inverse_primary": "#446900",
+                      "inverse_surface": "#e4e1e7",
+                      "on_background": "#e4e1e7",
+                      "on_error": "#690005",
+                      "on_error_container": "#ffdad6",
+                      "on_primary": "#213600",
+                      "on_primary_container": "#416400",
+                      "on_primary_fixed": "#121f00",
+                      "on_primary_fixed_variant": "#334f00",
+                      "on_secondary": "#3c0091",
+                      "on_secondary_container": "#c4abff",
+                      "on_secondary_fixed": "#23005c",
+                      "on_secondary_fixed_variant": "#5516be",
+                      "on_surface": "#e4e1e7",
+                      "on_surface_variant": "#c2cab0",
+                      "on_tertiary": "#68000a",
+                      "on_tertiary_container": "#b31420",
+                      "on_tertiary_fixed": "#410004",
+                      "on_tertiary_fixed_variant": "#930013",
+                      "outline": "#8c947c",
+                      "outline_variant": "#424936",
+                      "primary": "#ccff80",
+                      "primary_container": "#a3e635",
+                      "primary_fixed": "#b2f746",
+                      "primary_fixed_dim": "#98da27",
+                      "secondary": "#d0bcff",
+                      "secondary_container": "#571bc1",
+                      "secondary_fixed": "#e9ddff",
+                      "secondary_fixed_dim": "#d0bcff",
+                      "surface": "#131317",
+                      "surface_bright": "#39393d",
+                      "surface_container": "#1f1f23",
+                      "surface_container_high": "#2a292e",
+                      "surface_container_highest": "#353439",
+                      "surface_container_low": "#1b1b1f",
+                      "surface_container_lowest": "#0e0e12",
+                      "surface_dim": "#131317",
+                      "surface_tint": "#98da27",
+                      "surface_variant": "#353439",
+                      "tertiary": "#ffeae8",
+                      "tertiary_container": "#ffc4bf",
+                      "tertiary_fixed": "#ffdad7",
+                      "tertiary_fixed_dim": "#ffb3ad"
+                    },
+                    "overrideNeutralColor": "#16161a",
+                    "overridePrimaryColor": "#a3e635",
+                    "overrideSecondaryColor": "#8b5cf6",
+                    "overrideTertiaryColor": "#ef4444",
+                    "roundness": "ROUND_EIGHT",
+                    "spacing": {
+                      "container-padding": "1.5rem",
+                      "gutter": "1rem",
+                      "stack-lg": "2rem",
+                      "stack-md": "1rem",
+                      "stack-sm": "0.5rem"
+                    },
+                    "spacingScale": 2,
+                    "typography": {
+                      "body-md": {
+                        "fontFamily": "DM Sans",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px"
+                      },
+                      "code-sm": {
+                        "fontFamily": "IBM Plex Mono",
+                        "fontSize": "14px",
+                        "fontWeight": "400",
+                        "lineHeight": "20px"
+                      },
+                      "display-lg": {
+                        "fontFamily": "DM Sans",
+                        "fontSize": "48px",
+                        "fontWeight": "700",
+                        "letterSpacing": "-0.02em",
+                        "lineHeight": "56px"
+                      },
+                      "headline-md": {
+                        "fontFamily": "DM Sans",
+                        "fontSize": "32px",
+                        "fontWeight": "600",
+                        "letterSpacing": "-0.01em",
+                        "lineHeight": "40px"
+                      },
+                      "headline-md-mobile": {
+                        "fontFamily": "DM Sans",
+                        "fontSize": "24px",
+                        "fontWeight": "600",
+                        "lineHeight": "32px"
+                      },
+                      "label-caps": {
+                        "fontFamily": "IBM Plex Mono",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "letterSpacing": "0.05em",
+                        "lineHeight": "16px"
+                      },
+                      "title-sm": {
+                        "fontFamily": "DM Sans",
+                        "fontSize": "18px",
+                        "fontWeight": "600",
+                        "lineHeight": "24px"
+                      }
+                    }
+                  },
+                  "title": "Intelligence Metrics Dashboard",
+                  "width": "2560"
+                },
+                {
+                  "designSystem": {
+                    "designSystem": {
+                      "displayName": "Forge Intelligence",
+                      "styleGuidelines": "## Brand & Style\nThe design system is engineered for \"hacker-premium\" high-density environments. It targets a sophisticated audience of Turkish developers and DevOps engineers who require rapid information processing and mission-critical CI/CD oversight. \n\nThe aesthetic is a fusion of **Minimalism** and **Glassmorphism**, set against a deep, technical backdrop. It prioritizes clarity over decoration, using vibrant neon accents to signal state changes and code health. The interface should feel like a high-end command center—precise, dark-first, and highly responsive. All interactions utilize a 200ms transition curve to maintain a sense of fluid, mechanical speed.\n\n## Layout & Spacing\nThis system employs a strict **12-column fluid grid** for desktop, collapsing to 4 columns on mobile. \n- **Density:** The layout is high-density, utilizing a base-4 vertical rhythm. \n- **Margins:** Main application containers use 24px (1.5rem) padding. \n- **Grid:** Use a 16px gutter between columns. \n- **Reflow:** On tablet viewports, sidebars should collapse into icons to preserve the horizontal space required for code diffs. Components should prioritize horizontal stacking for data-rich attributes.\n\n## Elevation & Depth\nDepth is achieved through **Glassmorphism** rather than traditional drop shadows. \n- **Backgrounds:** Use a subtle mesh gradient behind the main content area to create visual interest.\n- **Surfaces:** Cards use the Deep Slate (#2A2A35) at 80% opacity with a 12px backdrop blur.\n- **Borders:** Containers feature a 1px inner stroke (border-white/10) to define edges against the dark background.\n- **Active Elevation:** When a card is hovered, increase its border-opacity and add a subtle glow using the Secondary Accent color (Electric Violet) at a very low spread.\n\n## Components\n- **Buttons:** Primary buttons use the Neon Lime background with black text for maximum contrast. Secondary buttons are outlined with a 1px violet stroke.\n- **Conflict Badges:** High-contrast, monochromatic backgrounds with bold IBM Plex Mono text (e.g., \"HIGH SEVERITY\" in Red/White).\n- **PR Collision Chips:** Small, pill-shaped indicators that appear in list views to show branch drift.\n- **Heatmap Cells:** Square nodes used for contribution graphs, using scales of Neon Lime (Success) and Electric Violet (CI Intensity).\n- **Inputs:** Dark backgrounds with a subtle bottom border that glows Neon Lime on focus.\n- **Lists:** High-density rows with 8px vertical padding, separated by 1px semi-transparent borders.\n- **Radial Graphs:** Nodes for CI intelligence visualizations should use 2px Electric Violet strokes with a soft outer glow.",
+                      "theme": {
+                        "bodyFont": "DM_SANS",
+                        "bodyFontFamily": "Dm Sans",
+                        "colorMode": "DARK",
+                        "colorVariant": "FIDELITY",
+                        "customColor": "#a3e635",
+                        "designMd": "---\nname: Forge Intelligence\ncolors:\n  surface: '#131317'\n  surface-dim: '#131317'\n  surface-bright: '#39393d'\n  surface-container-lowest: '#0e0e12'\n  surface-container-low: '#1b1b1f'\n  surface-container: '#1f1f23'\n  surface-container-high: '#2a292e'\n  surface-container-highest: '#353439'\n  on-surface: '#e4e1e7'\n  on-surface-variant: '#c2cab0'\n  inverse-surface: '#e4e1e7'\n  inverse-on-surface: '#303034'\n  outline: '#8c947c'\n  outline-variant: '#424936'\n  surface-tint: '#98da27'\n  primary: '#ccff80'\n  on-primary: '#213600'\n  primary-container: '#a3e635'\n  on-primary-container: '#416400'\n  inverse-primary: '#446900'\n  secondary: '#d0bcff'\n  on-secondary: '#3c0091'\n  secondary-container: '#571bc1'\n  on-secondary-container: '#c4abff'\n  tertiary: '#ffeae8'\n  on-tertiary: '#68000a'\n  tertiary-container: '#ffc4bf'\n  on-tertiary-container: '#b31420'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#b2f746'\n  primary-fixed-dim: '#98da27'\n  on-primary-fixed: '#121f00'\n  on-primary-fixed-variant: '#334f00'\n  secondary-fixed: '#e9ddff'\n  secondary-fixed-dim: '#d0bcff'\n  on-secondary-fixed: '#23005c'\n  on-secondary-fixed-variant: '#5516be'\n  tertiary-fixed: '#ffdad7'\n  tertiary-fixed-dim: '#ffb3ad'\n  on-tertiary-fixed: '#410004'\n  on-tertiary-fixed-variant: '#930013'\n  background: '#131317'\n  on-background: '#e4e1e7'\n  surface-variant: '#353439'\ntypography:\n  display-lg:\n    fontFamily: DM Sans\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: 56px\n    letterSpacing: -0.02em\n  headline-md:\n    fontFamily: DM Sans\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-md-mobile:\n    fontFamily: DM Sans\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n  title-sm:\n    fontFamily: DM Sans\n    fontSize: 18px\n    fontWeight: '600'\n    lineHeight: 24px\n  body-md:\n    fontFamily: DM Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  code-sm:\n    fontFamily: IBM Plex Mono\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  label-caps:\n    fontFamily: IBM Plex Mono\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: 16px\n    letterSpacing: 0.05em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  container-padding: 1.5rem\n  gutter: 1rem\n  stack-sm: 0.5rem\n  stack-md: 1rem\n  stack-lg: 2rem\n---\n\n## Brand & Style\nThe design system is engineered for \"hacker-premium\" high-density environments. It targets a sophisticated audience of Turkish developers and DevOps engineers who require rapid information processing and mission-critical CI/CD oversight. \n\nThe aesthetic is a fusion of **Minimalism** and **Glassmorphism**, set against a deep, technical backdrop. It prioritizes clarity over decoration, using vibrant neon accents to signal state changes and code health. The interface should feel like a high-end command center—precise, dark-first, and highly responsive. All interactions utilize a 200ms transition curve to maintain a sense of fluid, mechanical speed.\n\n## Colors\nThe palette is rooted in a \"Graphite\" base (#16161A) to reduce eye strain during extended coding sessions. \n- **Primary (Neon Lime):** Reserved for high-priority actions (Commit, Merge, Deploy) and success states. It represents the \"green light\" of passing tests.\n- **Secondary (Electric Violet):** Dedicated to the CI/CD pipeline, automation logic, and complex data visualization nodes.\n- **Tertiary (Alert Red):** Used strictly for merge conflicts, failed builds, and destructive actions.\n- **Surface (Deep Slate):** Applied to cards and containers with semi-transparent properties for depth.\n\n## Typography\nTypography reflects the duality of the platform: human-readable strategy and machine-readable execution.\n- **DM Sans** is the primary driver for navigation, headers, and UI labels, providing a modern, approachable face to the product.\n- **IBM Plex Mono** is the technical workhorse. It is used for all code snippets, git hashes, branch names, and terminal outputs. \n\nIn the Turkish locale, ensure the specific character cases (such as \"İ/i\" and \"I/ı\") are handled with correct OpenType features. Titles utilize tighter tracking for a more compact, authoritative feel.\n\n## Layout & Spacing\nThis system employs a strict **12-column fluid grid** for desktop, collapsing to 4 columns on mobile. \n- **Density:** The layout is high-density, utilizing a base-4 vertical rhythm. \n- **Margins:** Main application containers use 24px (1.5rem) padding. \n- **Grid:** Use a 16px gutter between columns. \n- **Reflow:** On tablet viewports, sidebars should collapse into icons to preserve the horizontal space required for code diffs. Components should prioritize horizontal stacking for data-rich attributes.\n\n## Elevation & Depth\nDepth is achieved through **Glassmorphism** rather than traditional drop shadows. \n- **Backgrounds:** Use a subtle mesh gradient behind the main content area to create visual interest.\n- **Surfaces:** Cards use the Deep Slate (#2A2A35) at 80% opacity with a 12px backdrop blur.\n- **Borders:** Containers feature a 1px inner stroke (border-white/10) to define edges against the dark background.\n- **Active Elevation:** When a card is hovered, increase its border-opacity and add a subtle glow using the Secondary Accent color (Electric Violet) at a very low spread.\n\n## Shapes\nThe design system uses a **Rounded** (0.5rem base) language for standard elements, scaling to **rounded-xl** (0.75rem to 1rem) for larger surface cards and input fields. This softens the \"hacker\" aesthetic, making it feel premium and contemporary. Interactive elements like \"PR Collision Chips\" use a fully pill-shaped (rounded-full) geometry to distinguish them from structural layout blocks.\n\n## Components\n- **Buttons:** Primary buttons use the Neon Lime background with black text for maximum contrast. Secondary buttons are outlined with a 1px violet stroke.\n- **Conflict Badges:** High-contrast, monochromatic backgrounds with bold IBM Plex Mono text (e.g., \"HIGH SEVERITY\" in Red/White).\n- **PR Collision Chips:** Small, pill-shaped indicators that appear in list views to show branch drift.\n- **Heatmap Cells:** Square nodes used for contribution graphs, using scales of Neon Lime (Success) and Electric Violet (CI Intensity).\n- **Inputs:** Dark backgrounds with a subtle bottom border that glows Neon Lime on focus.\n- **Lists:** High-density rows with 8px vertical padding, separated by 1px semi-transparent borders.\n- **Radial Graphs:** Nodes for CI intelligence visualizations should use 2px Electric Violet strokes with a soft outer glow.",
+                        "font": "DM_SANS",
+                        "headlineFont": "DM_SANS",
+                        "headlineFontFamily": "Dm Sans",
+                        "labelFontFamily": "ibmPlexMono",
+                        "namedColors": {
+                          "background": "#131317",
+                          "error": "#ffb4ab",
+                          "error_container": "#93000a",
+                          "inverse_on_surface": "#303034",
+                          "inverse_primary": "#446900",
+                          "inverse_surface": "#e4e1e7",
+                          "on_background": "#e4e1e7",
+                          "on_error": "#690005",
+                          "on_error_container": "#ffdad6",
+                          "on_primary": "#213600",
+                          "on_primary_container": "#416400",
+                          "on_primary_fixed": "#121f00",
+                          "on_primary_fixed_variant": "#334f00",
+                          "on_secondary": "#3c0091",
+                          "on_secondary_container": "#c4abff",
+                          "on_secondary_fixed": "#23005c",
+                          "on_secondary_fixed_variant": "#5516be",
+                          "on_surface": "#e4e1e7",
+                          "on_surface_variant": "#c2cab0",
+                          "on_tertiary": "#68000a",
+                          "on_tertiary_container": "#b31420",
+                          "on_tertiary_fixed": "#410004",
+                          "on_tertiary_fixed_variant": "#930013",
+                          "outline": "#8c947c",
+                          "outline_variant": "#424936",
+                          "primary": "#ccff80",
+                          "primary_container": "#a3e635",
+                          "primary_fixed": "#b2f746",
+                          "primary_fixed_dim": "#98da27",
+                          "secondary": "#d0bcff",
+                          "secondary_container": "#571bc1",
+                          "secondary_fixed": "#e9ddff",
+                          "secondary_fixed_dim": "#d0bcff",
+                          "surface": "#131317",
+                          "surface_bright": "#39393d",
+                          "surface_container": "#1f1f23",
+                          "surface_container_high": "#2a292e",
+                          "surface_container_highest": "#353439",
+                          "surface_container_low": "#1b1b1f",
+                          "surface_container_lowest": "#0e0e12",
+                          "surface_dim": "#131317",
+                          "surface_tint": "#98da27",
+                          "surface_variant": "#353439",
+                          "tertiary": "#ffeae8",
+                          "tertiary_container": "#ffc4bf",
+                          "tertiary_fixed": "#ffdad7",
+                          "tertiary_fixed_dim": "#ffb3ad"
+                        },
+                        "overrideNeutralColor": "#16161a",
+                        "overridePrimaryColor": "#a3e635",
+                        "overrideSecondaryColor": "#8b5cf6",
+                        "overrideTertiaryColor": "#ef4444",
+                        "roundness": "ROUND_EIGHT",
+                        "spacing": {
+                          "container-padding": "1.5rem",
+                          "gutter": "1rem",
+                          "stack-lg": "2rem",
+                          "stack-md": "1rem",
+                          "stack-sm": "0.5rem"
+                        },
+                        "spacingScale": 2,
+                        "typography": {
+                          "body-md": {
+                            "fontFamily": "DM Sans",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px"
+                          },
+                          "code-sm": {
+                            "fontFamily": "IBM Plex Mono",
+                            "fontSize": "14px",
+                            "fontWeight": "400",
+                            "lineHeight": "20px"
+                          },
+                          "display-lg": {
+                            "fontFamily": "DM Sans",
+                            "fontSize": "48px",
+                            "fontWeight": "700",
+                            "letterSpacing": "-0.02em",
+                            "lineHeight": "56px"
+                          },
+                          "headline-md": {
+                            "fontFamily": "DM Sans",
+                            "fontSize": "32px",
+                            "fontWeight": "600",
+                            "letterSpacing": "-0.01em",
+                            "lineHeight": "40px"
+                          },
+                          "headline-md-mobile": {
+                            "fontFamily": "DM Sans",
+                            "fontSize": "24px",
+                            "fontWeight": "600",
+                            "lineHeight": "32px"
+                          },
+                          "label-caps": {
+                            "fontFamily": "IBM Plex Mono",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "letterSpacing": "0.05em",
+                            "lineHeight": "16px"
+                          },
+                          "title-sm": {
+                            "fontFamily": "DM Sans",
+                            "fontSize": "18px",
+                            "fontWeight": "600",
+                            "lineHeight": "24px"
+                          }
+                        }
+                      }
+                    },
+                    "name": "assets/a025bc3b96894b9d9b6fe44c1de165fb",
+                    "version": "1"
+                  },
+                  "deviceType": "DESKTOP",
+                  "generatedBy": "figaro_agent",
+                  "height": "2048",
+                  "htmlCode": {
+                    "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2I2NGFlMWJmYTM3YjQyZDQ4ZjFlNDkwNTA4NThkMjcyEgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhMxMDE0Mjk2NjAwMzcxNDg1MTc1&filename=&opi=96797242",
+                    "mimeType": "text/html",
+                    "name": "projects/1014296600371485175/files/cc5aaf00a3f54e1c91d79f030a679c19"
+                  },
+                  "id": "f868048557e34c2a96b6d1ae54f13948",
+                  "name": "projects/1014296600371485175/screens/f868048557e34c2a96b6d1ae54f13948",
+                  "prompt": "PAGE 1 — MAIN WORKSPACE: \n- Layout: Left sidebar (SideNavBar), top nav (TopNavBar), and 12-column center repository panel.\n- Center Panel: List of active repositories with commit history.\n- Merge Conflict Inbox: A dedicated section with p-6 padding and rounded-xl cards. Include conflict severity badges, PR collision chips, and branch drift indicators.\n- Commit Inspector Drawer: A right-side slide-out panel (visible or partially open) showing commit metadata in IBM Plex Mono.\n- Style: Graphite #16161A background, glassmorphism cards #2A2A35, Neon Lime #A3E635 accents. High-density technical UI.",
+                  "screenMetadata": {
+                    "agentType": "PRO_AGENT",
+                    "status": "COMPLETE"
+                  },
+                  "screenType": "DESIGN",
+                  "screenshot": {
+                    "downloadUrl": "https://lh3.googleusercontent.com/aida/AP1WRLsJvfOr1x1UxllmksQKXHsLSUpYtum6H76Ei8U07yRIPQPsiV7LtBM7B-3sFPE_i36z1wUtL85_n8KgdhIjU-Dj16vuu_OqbRZVCMPA57kH_MAEuCwhG_ylAyAqSCOtu7kv3JNCBhhJPa-vhwG9BM9QChlBHbDGgPWAwDtaE3BOfflpLE1ZcQVkP45dZPsCJYv8S7NX7ABYtlrYJHjbvwFDzqOS7jP7OTkNVR850JvzdE-exYPo35pnXQ",
+                    "name": "projects/1014296600371485175/files/84a1c219b2f046d3a7b84b5c9fda0781"
+                  },
+                  "theme": {
+                    "bodyFont": "DM_SANS",
+                    "bodyFontFamily": "Dm Sans",
+                    "colorMode": "DARK",
+                    "colorVariant": "FIDELITY",
+                    "customColor": "#a3e635",
+                    "font": "DM_SANS",
+                    "headlineFont": "DM_SANS",
+                    "headlineFontFamily": "Dm Sans",
+                    "labelFontFamily": "ibmPlexMono",
+                    "namedColors": {
+                      "background": "#131317",
+                      "error": "#ffb4ab",
+                      "error_container": "#93000a",
+                      "inverse_on_surface": "#303034",
+                      "inverse_primary": "#446900",
+                      "inverse_surface": "#e4e1e7",
+                      "on_background": "#e4e1e7",
+                      "on_error": "#690005",
+                      "on_error_container": "#ffdad6",
+                      "on_primary": "#213600",
+                      "on_primary_container": "#416400",
+                      "on_primary_fixed": "#121f00",
+                      "on_primary_fixed_variant": "#334f00",
+                      "on_secondary": "#3c0091",
+                      "on_secondary_container": "#c4abff",
+                      "on_secondary_fixed": "#23005c",
+                      "on_secondary_fixed_variant": "#5516be",
+                      "on_surface": "#e4e1e7",
+                      "on_surface_variant": "#c2cab0",
+                      "on_tertiary": "#68000a",
+                      "on_tertiary_container": "#b31420",
+                      "on_tertiary_fixed": "#410004",
+                      "on_tertiary_fixed_variant": "#930013",
+                      "outline": "#8c947c",
+                      "outline_variant": "#424936",
+                      "primary": "#ccff80",
+                      "primary_container": "#a3e635",
+                      "primary_fixed": "#b2f746",
+                      "primary_fixed_dim": "#98da27",
+                      "secondary": "#d0bcff",
+                      "secondary_container": "#571bc1",
+                      "secondary_fixed": "#e9ddff",
+                      "secondary_fixed_dim": "#d0bcff",
+                      "surface": "#131317",
+                      "surface_bright": "#39393d",
+                      "surface_container": "#1f1f23",
+                      "surface_container_high": "#2a292e",
+                      "surface_container_highest": "#353439",
+                      "surface_container_low": "#1b1b1f",
+                      "surface_container_lowest": "#0e0e12",
+                      "surface_dim": "#131317",
+                      "surface_tint": "#98da27",
+                      "surface_variant": "#353439",
+                      "tertiary": "#ffeae8",
+                      "tertiary_container": "#ffc4bf",
+                      "tertiary_fixed": "#ffdad7",
+                      "tertiary_fixed_dim": "#ffb3ad"
+                    },
+                    "overrideNeutralColor": "#16161a",
+                    "overridePrimaryColor": "#a3e635",
+                    "overrideSecondaryColor": "#8b5cf6",
+                    "overrideTertiaryColor": "#ef4444",
+                    "roundness": "ROUND_EIGHT",
+                    "spacing": {
+                      "container-padding": "1.5rem",
+                      "gutter": "1rem",
+                      "stack-lg": "2rem",
+                      "stack-md": "1rem",
+                      "stack-sm": "0.5rem"
+                    },
+                    "spacingScale": 2,
+                    "typography": {
+                      "body-md": {
+                        "fontFamily": "DM Sans",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px"
+                      },
+                      "code-sm": {
+                        "fontFamily": "IBM Plex Mono",
+                        "fontSize": "14px",
+                        "fontWeight": "400",
+                        "lineHeight": "20px"
+                      },
+                      "display-lg": {
+                        "fontFamily": "DM Sans",
+                        "fontSize": "48px",
+                        "fontWeight": "700",
+                        "letterSpacing": "-0.02em",
+                        "lineHeight": "56px"
+                      },
+                      "headline-md": {
+                        "fontFamily": "DM Sans",
+                        "fontSize": "32px",
+                        "fontWeight": "600",
+                        "letterSpacing": "-0.01em",
+                        "lineHeight": "40px"
+                      },
+                      "headline-md-mobile": {
+                        "fontFamily": "DM Sans",
+                        "fontSize": "24px",
+                        "fontWeight": "600",
+                        "lineHeight": "32px"
+                      },
+                      "label-caps": {
+                        "fontFamily": "IBM Plex Mono",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "letterSpacing": "0.05em",
+                        "lineHeight": "16px"
+                      },
+                      "title-sm": {
+                        "fontFamily": "DM Sans",
+                        "fontSize": "18px",
+                        "fontWeight": "600",
+                        "lineHeight": "24px"
+                      }
+                    }
+                  },
+                  "title": "RepoForge Workspace",
+                  "width": "2560"
+                },
+                {
+                  "designSystem": {
+                    "designSystem": {
+                      "displayName": "Forge Intelligence",
+                      "styleGuidelines": "## Brand & Style\nThe design system is engineered for \"hacker-premium\" high-density environments. It targets a sophisticated audience of Turkish developers and DevOps engineers who require rapid information processing and mission-critical CI/CD oversight. \n\nThe aesthetic is a fusion of **Minimalism** and **Glassmorphism**, set against a deep, technical backdrop. It prioritizes clarity over decoration, using vibrant neon accents to signal state changes and code health. The interface should feel like a high-end command center—precise, dark-first, and highly responsive. All interactions utilize a 200ms transition curve to maintain a sense of fluid, mechanical speed.\n\n## Layout & Spacing\nThis system employs a strict **12-column fluid grid** for desktop, collapsing to 4 columns on mobile. \n- **Density:** The layout is high-density, utilizing a base-4 vertical rhythm. \n- **Margins:** Main application containers use 24px (1.5rem) padding. \n- **Grid:** Use a 16px gutter between columns. \n- **Reflow:** On tablet viewports, sidebars should collapse into icons to preserve the horizontal space required for code diffs. Components should prioritize horizontal stacking for data-rich attributes.\n\n## Elevation & Depth\nDepth is achieved through **Glassmorphism** rather than traditional drop shadows. \n- **Backgrounds:** Use a subtle mesh gradient behind the main content area to create visual interest.\n- **Surfaces:** Cards use the Deep Slate (#2A2A35) at 80% opacity with a 12px backdrop blur.\n- **Borders:** Containers feature a 1px inner stroke (border-white/10) to define edges against the dark background.\n- **Active Elevation:** When a card is hovered, increase its border-opacity and add a subtle glow using the Secondary Accent color (Electric Violet) at a very low spread.\n\n## Components\n- **Buttons:** Primary buttons use the Neon Lime background with black text for maximum contrast. Secondary buttons are outlined with a 1px violet stroke.\n- **Conflict Badges:** High-contrast, monochromatic backgrounds with bold IBM Plex Mono text (e.g., \"HIGH SEVERITY\" in Red/White).\n- **PR Collision Chips:** Small, pill-shaped indicators that appear in list views to show branch drift.\n- **Heatmap Cells:** Square nodes used for contribution graphs, using scales of Neon Lime (Success) and Electric Violet (CI Intensity).\n- **Inputs:** Dark backgrounds with a subtle bottom border that glows Neon Lime on focus.\n- **Lists:** High-density rows with 8px vertical padding, separated by 1px semi-transparent borders.\n- **Radial Graphs:** Nodes for CI intelligence visualizations should use 2px Electric Violet strokes with a soft outer glow.",
+                      "theme": {
+                        "bodyFont": "DM_SANS",
+                        "bodyFontFamily": "Dm Sans",
+                        "colorMode": "DARK",
+                        "colorVariant": "FIDELITY",
+                        "customColor": "#a3e635",
+                        "designMd": "---\nname: Forge Intelligence\ncolors:\n  surface: '#131317'\n  surface-dim: '#131317'\n  surface-bright: '#39393d'\n  surface-container-lowest: '#0e0e12'\n  surface-container-low: '#1b1b1f'\n  surface-container: '#1f1f23'\n  surface-container-high: '#2a292e'\n  surface-container-highest: '#353439'\n  on-surface: '#e4e1e7'\n  on-surface-variant: '#c2cab0'\n  inverse-surface: '#e4e1e7'\n  inverse-on-surface: '#303034'\n  outline: '#8c947c'\n  outline-variant: '#424936'\n  surface-tint: '#98da27'\n  primary: '#ccff80'\n  on-primary: '#213600'\n  primary-container: '#a3e635'\n  on-primary-container: '#416400'\n  inverse-primary: '#446900'\n  secondary: '#d0bcff'\n  on-secondary: '#3c0091'\n  secondary-container: '#571bc1'\n  on-secondary-container: '#c4abff'\n  tertiary: '#ffeae8'\n  on-tertiary: '#68000a'\n  tertiary-container: '#ffc4bf'\n  on-tertiary-container: '#b31420'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#b2f746'\n  primary-fixed-dim: '#98da27'\n  on-primary-fixed: '#121f00'\n  on-primary-fixed-variant: '#334f00'\n  secondary-fixed: '#e9ddff'\n  secondary-fixed-dim: '#d0bcff'\n  on-secondary-fixed: '#23005c'\n  on-secondary-fixed-variant: '#5516be'\n  tertiary-fixed: '#ffdad7'\n  tertiary-fixed-dim: '#ffb3ad'\n  on-tertiary-fixed: '#410004'\n  on-tertiary-fixed-variant: '#930013'\n  background: '#131317'\n  on-background: '#e4e1e7'\n  surface-variant: '#353439'\ntypography:\n  display-lg:\n    fontFamily: DM Sans\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: 56px\n    letterSpacing: -0.02em\n  headline-md:\n    fontFamily: DM Sans\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-md-mobile:\n    fontFamily: DM Sans\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n  title-sm:\n    fontFamily: DM Sans\n    fontSize: 18px\n    fontWeight: '600'\n    lineHeight: 24px\n  body-md:\n    fontFamily: DM Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  code-sm:\n    fontFamily: IBM Plex Mono\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  label-caps:\n    fontFamily: IBM Plex Mono\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: 16px\n    letterSpacing: 0.05em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  container-padding: 1.5rem\n  gutter: 1rem\n  stack-sm: 0.5rem\n  stack-md: 1rem\n  stack-lg: 2rem\n---\n\n## Brand & Style\nThe design system is engineered for \"hacker-premium\" high-density environments. It targets a sophisticated audience of Turkish developers and DevOps engineers who require rapid information processing and mission-critical CI/CD oversight. \n\nThe aesthetic is a fusion of **Minimalism** and **Glassmorphism**, set against a deep, technical backdrop. It prioritizes clarity over decoration, using vibrant neon accents to signal state changes and code health. The interface should feel like a high-end command center—precise, dark-first, and highly responsive. All interactions utilize a 200ms transition curve to maintain a sense of fluid, mechanical speed.\n\n## Colors\nThe palette is rooted in a \"Graphite\" base (#16161A) to reduce eye strain during extended coding sessions. \n- **Primary (Neon Lime):** Reserved for high-priority actions (Commit, Merge, Deploy) and success states. It represents the \"green light\" of passing tests.\n- **Secondary (Electric Violet):** Dedicated to the CI/CD pipeline, automation logic, and complex data visualization nodes.\n- **Tertiary (Alert Red):** Used strictly for merge conflicts, failed builds, and destructive actions.\n- **Surface (Deep Slate):** Applied to cards and containers with semi-transparent properties for depth.\n\n## Typography\nTypography reflects the duality of the platform: human-readable strategy and machine-readable execution.\n- **DM Sans** is the primary driver for navigation, headers, and UI labels, providing a modern, approachable face to the product.\n- **IBM Plex Mono** is the technical workhorse. It is used for all code snippets, git hashes, branch names, and terminal outputs. \n\nIn the Turkish locale, ensure the specific character cases (such as \"İ/i\" and \"I/ı\") are handled with correct OpenType features. Titles utilize tighter tracking for a more compact, authoritative feel.\n\n## Layout & Spacing\nThis system employs a strict **12-column fluid grid** for desktop, collapsing to 4 columns on mobile. \n- **Density:** The layout is high-density, utilizing a base-4 vertical rhythm. \n- **Margins:** Main application containers use 24px (1.5rem) padding. \n- **Grid:** Use a 16px gutter between columns. \n- **Reflow:** On tablet viewports, sidebars should collapse into icons to preserve the horizontal space required for code diffs. Components should prioritize horizontal stacking for data-rich attributes.\n\n## Elevation & Depth\nDepth is achieved through **Glassmorphism** rather than traditional drop shadows. \n- **Backgrounds:** Use a subtle mesh gradient behind the main content area to create visual interest.\n- **Surfaces:** Cards use the Deep Slate (#2A2A35) at 80% opacity with a 12px backdrop blur.\n- **Borders:** Containers feature a 1px inner stroke (border-white/10) to define edges against the dark background.\n- **Active Elevation:** When a card is hovered, increase its border-opacity and add a subtle glow using the Secondary Accent color (Electric Violet) at a very low spread.\n\n## Shapes\nThe design system uses a **Rounded** (0.5rem base) language for standard elements, scaling to **rounded-xl** (0.75rem to 1rem) for larger surface cards and input fields. This softens the \"hacker\" aesthetic, making it feel premium and contemporary. Interactive elements like \"PR Collision Chips\" use a fully pill-shaped (rounded-full) geometry to distinguish them from structural layout blocks.\n\n## Components\n- **Buttons:** Primary buttons use the Neon Lime background with black text for maximum contrast. Secondary buttons are outlined with a 1px violet stroke.\n- **Conflict Badges:** High-contrast, monochromatic backgrounds with bold IBM Plex Mono text (e.g., \"HIGH SEVERITY\" in Red/White).\n- **PR Collision Chips:** Small, pill-shaped indicators that appear in list views to show branch drift.\n- **Heatmap Cells:** Square nodes used for contribution graphs, using scales of Neon Lime (Success) and Electric Violet (CI Intensity).\n- **Inputs:** Dark backgrounds with a subtle bottom border that glows Neon Lime on focus.\n- **Lists:** High-density rows with 8px vertical padding, separated by 1px semi-transparent borders.\n- **Radial Graphs:** Nodes for CI intelligence visualizations should use 2px Electric Violet strokes with a soft outer glow.",
+                        "font": "DM_SANS",
+                        "headlineFont": "DM_SANS",
+                        "headlineFontFamily": "Dm Sans",
+                        "labelFontFamily": "ibmPlexMono",
+                        "namedColors": {
+                          "background": "#131317",
+                          "error": "#ffb4ab",
+                          "error_container": "#93000a",
+                          "inverse_on_surface": "#303034",
+                          "inverse_primary": "#446900",
+                          "inverse_surface": "#e4e1e7",
+                          "on_background": "#e4e1e7",
+                          "on_error": "#690005",
+                          "on_error_container": "#ffdad6",
+                          "on_primary": "#213600",
+                          "on_primary_container": "#416400",
+                          "on_primary_fixed": "#121f00",
+                          "on_primary_fixed_variant": "#334f00",
+                          "on_secondary": "#3c0091",
+                          "on_secondary_container": "#c4abff",
+                          "on_secondary_fixed": "#23005c",
+                          "on_secondary_fixed_variant": "#5516be",
+                          "on_surface": "#e4e1e7",
+                          "on_surface_variant": "#c2cab0",
+                          "on_tertiary": "#68000a",
+                          "on_tertiary_container": "#b31420",
+                          "on_tertiary_fixed": "#410004",
+                          "on_tertiary_fixed_variant": "#930013",
+                          "outline": "#8c947c",
+                          "outline_variant": "#424936",
+                          "primary": "#ccff80",
+                          "primary_container": "#a3e635",
+                          "primary_fixed": "#b2f746",
+                          "primary_fixed_dim": "#98da27",
+                          "secondary": "#d0bcff",
+                          "secondary_container": "#571bc1",
+                          "secondary_fixed": "#e9ddff",
+                          "secondary_fixed_dim": "#d0bcff",
+                          "surface": "#131317",
+                          "surface_bright": "#39393d",
+                          "surface_container": "#1f1f23",
+                          "surface_container_high": "#2a292e",
+                          "surface_container_highest": "#353439",
+                          "surface_container_low": "#1b1b1f",
+                          "surface_container_lowest": "#0e0e12",
+                          "surface_dim": "#131317",
+                          "surface_tint": "#98da27",
+                          "surface_variant": "#353439",
+                          "tertiary": "#ffeae8",
+                          "tertiary_container": "#ffc4bf",
+                          "tertiary_fixed": "#ffdad7",
+                          "tertiary_fixed_dim": "#ffb3ad"
+                        },
+                        "overrideNeutralColor": "#16161a",
+                        "overridePrimaryColor": "#a3e635",
+                        "overrideSecondaryColor": "#8b5cf6",
+                        "overrideTertiaryColor": "#ef4444",
+                        "roundness": "ROUND_EIGHT",
+                        "spacing": {
+                          "container-padding": "1.5rem",
+                          "gutter": "1rem",
+                          "stack-lg": "2rem",
+                          "stack-md": "1rem",
+                          "stack-sm": "0.5rem"
+                        },
+                        "spacingScale": 2,
+                        "typography": {
+                          "body-md": {
+                            "fontFamily": "DM Sans",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px"
+                          },
+                          "code-sm": {
+                            "fontFamily": "IBM Plex Mono",
+                            "fontSize": "14px",
+                            "fontWeight": "400",
+                            "lineHeight": "20px"
+                          },
+                          "display-lg": {
+                            "fontFamily": "DM Sans",
+                            "fontSize": "48px",
+                            "fontWeight": "700",
+                            "letterSpacing": "-0.02em",
+                            "lineHeight": "56px"
+                          },
+                          "headline-md": {
+                            "fontFamily": "DM Sans",
+                            "fontSize": "32px",
+                            "fontWeight": "600",
+                            "letterSpacing": "-0.01em",
+                            "lineHeight": "40px"
+                          },
+                          "headline-md-mobile": {
+                            "fontFamily": "DM Sans",
+                            "fontSize": "24px",
+                            "fontWeight": "600",
+                            "lineHeight": "32px"
+                          },
+                          "label-caps": {
+                            "fontFamily": "IBM Plex Mono",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "letterSpacing": "0.05em",
+                            "lineHeight": "16px"
+                          },
+                          "title-sm": {
+                            "fontFamily": "DM Sans",
+                            "fontSize": "18px",
+                            "fontWeight": "600",
+                            "lineHeight": "24px"
+                          }
+                        }
+                      }
+                    },
+                    "name": "assets/a025bc3b96894b9d9b6fe44c1de165fb",
+                    "version": "1"
+                  },
+                  "deviceType": "DESKTOP",
+                  "generatedBy": "figaro_agent",
+                  "height": "2608",
+                  "htmlCode": {
+                    "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzI3NWUxZGY4MmVhYTQ3NjI5M2NkMjY3ZWE1NzIxNDQ4EgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhMxMDE0Mjk2NjAwMzcxNDg1MTc1&filename=&opi=96797242",
+                    "mimeType": "text/html",
+                    "name": "projects/1014296600371485175/files/e8feea7274a0417b853947e9d342b7c9"
+                  },
+                  "id": "e225904943f440a5878e8b5c2317aea4",
+                  "name": "projects/1014296600371485175/screens/e225904943f440a5878e8b5c2317aea4",
+                  "prompt": "PAGE 3 — TEAM & SETTINGS PANEL:\n- Layout: 12-column grid with p-6 padding.\n- Enterprise Management: List of users with roles and last active status.\n- API Key Matrices: A table/grid showing security tokens and access levels in IBM Plex Mono.\n- Billing Status: Enterprise tier billing summary with rounded-xl cards.\n- Profile Workflows: Interactive settings for notification routing and CI hooks.\n- Style: Consistent with the Graphite and Neon Lime theme. Hover transitions duration-200 on all list items and buttons.",
+                  "screenMetadata": {
+                    "agentType": "PRO_AGENT",
+                    "status": "COMPLETE"
+                  },
+                  "screenType": "DESIGN",
+                  "screenshot": {
+                    "downloadUrl": "https://lh3.googleusercontent.com/aida/AP1WRLtpFW498PebI0Q6iHz8wDanMnIpktusTSCbhu76oCf2hSd8r_u9HNVeyM0NOatdstcy9ngK5-ku2GzreAKz82ZN0lw4jFz8_uct9LYZzY_uvhxlgsniq_UqR9qf559K_bh0XXjbsOiE5gzL8pBfjgcw5q3wSYZ2RCFU2iJYrMFl98wyv4QE2VNLqhbaUOG9nPiC_UL3fQXwUpGmyqo52TCMuMnB-MBbqmfC23aRvB3WOepKutJV47GYYPM",
+                    "name": "projects/1014296600371485175/files/3293f21389c14898883f08a825cb5e2c"
+                  },
+                  "theme": {
+                    "bodyFont": "DM_SANS",
+                    "bodyFontFamily": "Dm Sans",
+                    "colorMode": "DARK",
+                    "colorVariant": "FIDELITY",
+                    "customColor": "#a3e635",
+                    "font": "DM_SANS",
+                    "headlineFont": "DM_SANS",
+                    "headlineFontFamily": "Dm Sans",
+                    "labelFontFamily": "ibmPlexMono",
+                    "namedColors": {
+                      "background": "#131317",
+                      "error": "#ffb4ab",
+                      "error_container": "#93000a",
+                      "inverse_on_surface": "#303034",
+                      "inverse_primary": "#446900",
+                      "inverse_surface": "#e4e1e7",
+                      "on_background": "#e4e1e7",
+                      "on_error": "#690005",
+                      "on_error_container": "#ffdad6",
+                      "on_primary": "#213600",
+                      "on_primary_container": "#416400",
+                      "on_primary_fixed": "#121f00",
+                      "on_primary_fixed_variant": "#334f00",
+                      "on_secondary": "#3c0091",
+                      "on_secondary_container": "#c4abff",
+                      "on_secondary_fixed": "#23005c",
+                      "on_secondary_fixed_variant": "#5516be",
+                      "on_surface": "#e4e1e7",
+                      "on_surface_variant": "#c2cab0",
+                      "on_tertiary": "#68000a",
+                      "on_tertiary_container": "#b31420",
+                      "on_tertiary_fixed": "#410004",
+                      "on_tertiary_fixed_variant": "#930013",
+                      "outline": "#8c947c",
+                      "outline_variant": "#424936",
+                      "primary": "#ccff80",
+                      "primary_container": "#a3e635",
+                      "primary_fixed": "#b2f746",
+                      "primary_fixed_dim": "#98da27",
+                      "secondary": "#d0bcff",
+                      "secondary_container": "#571bc1",
+                      "secondary_fixed": "#e9ddff",
+                      "secondary_fixed_dim": "#d0bcff",
+                      "surface": "#131317",
+                      "surface_bright": "#39393d",
+                      "surface_container": "#1f1f23",
+                      "surface_container_high": "#2a292e",
+                      "surface_container_highest": "#353439",
+                      "surface_container_low": "#1b1b1f",
+                      "surface_container_lowest": "#0e0e12",
+                      "surface_dim": "#131317",
+                      "surface_tint": "#98da27",
+                      "surface_variant": "#353439",
+                      "tertiary": "#ffeae8",
+                      "tertiary_container": "#ffc4bf",
+                      "tertiary_fixed": "#ffdad7",
+                      "tertiary_fixed_dim": "#ffb3ad"
+                    },
+                    "overrideNeutralColor": "#16161a",
+                    "overridePrimaryColor": "#a3e635",
+                    "overrideSecondaryColor": "#8b5cf6",
+                    "overrideTertiaryColor": "#ef4444",
+                    "roundness": "ROUND_EIGHT",
+                    "spacing": {
+                      "container-padding": "1.5rem",
+                      "gutter": "1rem",
+                      "stack-lg": "2rem",
+                      "stack-md": "1rem",
+                      "stack-sm": "0.5rem"
+                    },
+                    "spacingScale": 2,
+                    "typography": {
+                      "body-md": {
+                        "fontFamily": "DM Sans",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px"
+                      },
+                      "code-sm": {
+                        "fontFamily": "IBM Plex Mono",
+                        "fontSize": "14px",
+                        "fontWeight": "400",
+                        "lineHeight": "20px"
+                      },
+                      "display-lg": {
+                        "fontFamily": "DM Sans",
+                        "fontSize": "48px",
+                        "fontWeight": "700",
+                        "letterSpacing": "-0.02em",
+                        "lineHeight": "56px"
+                      },
+                      "headline-md": {
+                        "fontFamily": "DM Sans",
+                        "fontSize": "32px",
+                        "fontWeight": "600",
+                        "letterSpacing": "-0.01em",
+                        "lineHeight": "40px"
+                      },
+                      "headline-md-mobile": {
+                        "fontFamily": "DM Sans",
+                        "fontSize": "24px",
+                        "fontWeight": "600",
+                        "lineHeight": "32px"
+                      },
+                      "label-caps": {
+                        "fontFamily": "IBM Plex Mono",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "letterSpacing": "0.05em",
+                        "lineHeight": "16px"
+                      },
+                      "title-sm": {
+                        "fontFamily": "DM Sans",
+                        "fontSize": "18px",
+                        "fontWeight": "600",
+                        "lineHeight": "24px"
+                      }
+                    }
+                  },
+                  "title": "Team & Enterprise Settings",
+                  "width": "2560"
+                }
+              ],
+              "theme": {}
+            }
+          },
+          {
+            "text": "I've designed the RepoForge design system and three core screens, establishing a premium, high-density aesthetic tailored for enterprise DevOps and engineering teams.\n\n### Design Highlights:\n- **Visual Identity**: A \"Graphite\" (#16161A) dark-first foundation with \"Neon Lime\" (#A3E635) for primary operational actions and \"Electric Violet\" (#8B5CF6) for CI/CD intelligence and data visualization.\n- **High-Density Layout**: Every screen utilizes a 12-column grid with precise `p-6` padding and `rounded-xl` corners, balancing information density with clean, glassmorphic surfaces.\n- **Functional Mutations**:\n    - **Workspace**: Features the Merge Conflict Inbox and a Commit Inspector drawer for deep code analysis.\n    - **Metrics Dashboard**: Implements the Dependency Blast Radius heatmap and Change Impact charts using the specialized color scale.\n    - **Team & Settings**: A structured matrix for enterprise user management and API security.\n\n### Artifacts Produced:\n1. **Design System**: [Design_System] (Forge Intelligence)\n2. **Main Workspace**: RepoForge Workspace\n3. **Metrics Dashboard**: Intelligence Metrics Dashboard\n4. **Settings Panel**: Team & Enterprise Settings\n\nHow would you like to refine these views? We could dive deeper into the CI failure radar visualization or explore the mobile experience for on-call engineers."
+          },
+          {
+            "suggestion": "Add a detailed CI failure radar to the dashboard"
+          },
+          {
+            "suggestion": "Show the mobile view for the conflict inbox"
+          },
+          {
+            "suggestion": "Refine the commit inspector drawer layout"
+          }
+        ],
+        "projectId": "1014296600371485175",
+        "sessionId": "14140243353962273835"
+      }
+    }
+  },
+  "designSystem": {
+    "error": {
+      "code": -32602,
+      "message": "Tools Call name is not found in the list of tools"
+    },
+    "id": 4,
+    "jsonrpc": "2.0"
+  },
+  "colors": {
+    "background": "#16161A",
+    "surface": "#2A2A35",
+    "accent": "#A3E635",
+    "secondary": "#8B5CF6"
+  },
+  "theme": "Graphite Violet & Neon Lime"
+}

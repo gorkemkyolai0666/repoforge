@@ -1,0 +1,16 @@
+{
+  "projectId": "6704871488673740733",
+  "projectName": "RepoForge",
+  "competitor": "GitHub",
+  "colors": {
+    "background": "#16161A",
+    "surface": "#2A2A35",
+    "brandAccent": "#ff6b6b",
+    "secondaryAccent": "#8B5CF6"
+  },
+  "typography": {
+    "ui": "DM Sans",
+    "mono": "IBM Plex Mono"
+  },
+  "source": "stitch_api_live"
+}
